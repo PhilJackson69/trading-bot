@@ -1,0 +1,5 @@
+{
+    "sma_period": 38,
+    "atr_multiplier": 1.6,
+    "take_profit_pct": 0.02
+}

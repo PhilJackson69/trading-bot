@@ -1,0 +1,61 @@
+2025-07-20 22:18:42.462 
+Warning: the config option 'server.enableCORS=false' is not compatible with
+'server.enableXsrfProtection=true'.
+As a result, 'server.enableCORS' is being overridden to 'true'.
+
+More information:
+In order to protect against CSRF attacks, we send a cookie with each request.
+To do so, we must specify allowable origins, which places a restriction on
+cross-origin resource sharing.
+
+If cross origin resource sharing is required, please disable server.enableXsrfProtection.
+            
+
+Collecting usage statistics. To deactivate, set browser.gatherUsageStats to false.
+
+
+  You can now view your Streamlit app in your browser.
+
+  URL: http://0.0.0.0:8501
+
+/home/isaac_bluestein1890/trading-bot/core/data.py:5: FutureWarning: YF.download() has changed argument auto_adjust default to True
+  raw_data = yf.download(ticker, period=f"{lookback_days}d", interval="1d", progress=False)
+/home/isaac_bluestein1890/trading-bot/core/data.py:5: FutureWarning: YF.download() has changed argument auto_adjust default to True
+  raw_data = yf.download(ticker, period=f"{lookback_days}d", interval="1d", progress=False)
+/home/isaac_bluestein1890/trading-bot/core/data.py:5: FutureWarning: YF.download() has changed argument auto_adjust default to True
+  raw_data = yf.download(ticker, period=f"{lookback_days}d", interval="1d", progress=False)
+/home/isaac_bluestein1890/trading-bot/core/data.py:5: FutureWarning: YF.download() has changed argument auto_adjust default to True
+  raw_data = yf.download(ticker, period=f"{lookback_days}d", interval="1d", progress=False)
+/home/isaac_bluestein1890/trading-bot/core/data.py:5: FutureWarning: YF.download() has changed argument auto_adjust default to True
+  raw_data = yf.download(ticker, period=f"{lookback_days}d", interval="1d", progress=False)
+/home/isaac_bluestein1890/trading-bot/core/data.py:5: FutureWarning: YF.download() has changed argument auto_adjust default to True
+  raw_data = yf.download(ticker, period=f"{lookback_days}d", interval="1d", progress=False)
+/home/isaac_bluestein1890/trading-bot/core/data.py:5: FutureWarning: YF.download() has changed argument auto_adjust default to True
+  raw_data = yf.download(ticker, period=f"{lookback_days}d", interval="1d", progress=False)
+/home/isaac_bluestein1890/trading-bot/core/data.py:5: FutureWarning: YF.download() has changed argument auto_adjust default to True
+  raw_data = yf.download(ticker, period=f"{lookback_days}d", interval="1d", progress=False)
+/home/isaac_bluestein1890/trading-bot/core/data.py:5: FutureWarning: YF.download() has changed argument auto_adjust default to True
+  raw_data = yf.download(ticker, period=f"{lookback_days}d", interval="1d", progress=False)
+[DEBUG] Type returned from yf.download() for AAPL: <class 'pandas.core.frame.DataFrame'>
+[DEBUG] Columns after cleanup for AAPL: ['close_aapl', 'high_aapl', 'low_aapl', 'open_aapl', 'volume_aapl']
+[DEBUG] Type returned from yf.download() for AMD: <class 'pandas.core.frame.DataFrame'>
+[DEBUG] Columns after cleanup for AMD: ['close_amd', 'high_amd', 'low_amd', 'open_amd', 'volume_amd']
+[DEBUG] Type returned from yf.download() for MSFT: <class 'pandas.core.frame.DataFrame'>
+[DEBUG] Columns after cleanup for MSFT: ['close_msft', 'high_msft', 'low_msft', 'open_msft', 'volume_msft']
+[WARN] Google Sheets logging disabled: [Errno 2] No such file or directory: 'credentials.json'
+[DEBUG] Type returned from yf.download() for AAPL: <class 'pandas.core.frame.DataFrame'>
+[DEBUG] Columns after cleanup for AAPL: ['close_aapl', 'high_aapl', 'low_aapl', 'open_aapl', 'volume_aapl']
+[DEBUG] Type returned from yf.download() for AMD: <class 'pandas.core.frame.DataFrame'>
+[DEBUG] Columns after cleanup for AMD: ['close_amd', 'high_amd', 'low_amd', 'open_amd', 'volume_amd']
+[DEBUG] Type returned from yf.download() for MSFT: <class 'pandas.core.frame.DataFrame'>
+[DEBUG] Columns after cleanup for MSFT: ['close_msft', 'high_msft', 'low_msft', 'open_msft', 'volume_msft']
+[ERROR] Unable to fetch logs from Google Sheets: [Errno 2] No such file or directory: 'credentials.json'
+[WARN] Google Sheets logging disabled: [Errno 2] No such file or directory: 'credentials.json'
+[DEBUG] Type returned from yf.download() for AAPL: <class 'pandas.core.frame.DataFrame'>
+[DEBUG] Columns after cleanup for AAPL: ['close_aapl', 'high_aapl', 'low_aapl', 'open_aapl', 'volume_aapl']
+[DEBUG] Type returned from yf.download() for AMD: <class 'pandas.core.frame.DataFrame'>
+[DEBUG] Columns after cleanup for AMD: ['close_amd', 'high_amd', 'low_amd', 'open_amd', 'volume_amd']
+[DEBUG] Type returned from yf.download() for MSFT: <class 'pandas.core.frame.DataFrame'>
+[DEBUG] Columns after cleanup for MSFT: ['close_msft', 'high_msft', 'low_msft', 'open_msft', 'volume_msft']
+[ERROR] Unable to fetch logs from Google Sheets: [Errno 2] No such file or directory: 'credentials.json'
+  Stopping...

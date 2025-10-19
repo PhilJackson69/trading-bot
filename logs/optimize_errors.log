@@ -1,0 +1,250 @@
+Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/auto_backtest.py", line 4, in <module>
+    from core.optimize import walk_forward_optimize
+  File "/home/isaac_bluestein1890/trading-bot/core/optimize.py", line 1, in <module>
+    import numpy as np
+ModuleNotFoundError: No module named 'numpy'
+Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/auto_backtest.py", line 4, in <module>
+    from core.optimize import walk_forward_optimize
+ImportError: cannot import name 'walk_forward_optimize' from 'core.optimize' (/home/isaac_bluestein1890/trading-bot/core/optimize.py)
+Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/auto_backtest.py", line 4, in <module>
+    from core.optimize import walk_forward_optimize
+ImportError: cannot import name 'walk_forward_optimize' from 'core.optimize' (/home/isaac_bluestein1890/trading-bot/core/optimize.py)
+Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/auto_backtest.py", line 4, in <module>
+    from core.optimize import walk_forward_optimize
+ImportError: cannot import name 'walk_forward_optimize' from 'core.optimize' (/home/isaac_bluestein1890/trading-bot/core/optimize.py)
+Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/auto_backtest.py", line 4, in <module>
+    from core.optimize import walk_forward_optimize
+ImportError: cannot import name 'walk_forward_optimize' from 'core.optimize' (/home/isaac_bluestein1890/trading-bot/core/optimize.py)
+Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/auto_backtest.py", line 4, in <module>
+    from core.optimize import walk_forward_optimize
+ImportError: cannot import name 'walk_forward_optimize' from 'core.optimize' (/home/isaac_bluestein1890/trading-bot/core/optimize.py)
+Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/auto_backtest.py", line 4, in <module>
+    from core.optimize import walk_forward_optimize
+ImportError: cannot import name 'walk_forward_optimize' from 'core.optimize' (/home/isaac_bluestein1890/trading-bot/core/optimize.py)
+Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/auto_backtest.py", line 4, in <module>
+    from core.optimize import walk_forward_optimize
+ImportError: cannot import name 'walk_forward_optimize' from 'core.optimize' (/home/isaac_bluestein1890/trading-bot/core/optimize.py)
+Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/auto_backtest.py", line 4, in <module>
+    from core.optimize import walk_forward_optimize
+ImportError: cannot import name 'walk_forward_optimize' from 'core.optimize' (/home/isaac_bluestein1890/trading-bot/core/optimize.py)
+Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/auto_backtest.py", line 4, in <module>
+    from core.optimize import walk_forward_optimize
+ImportError: cannot import name 'walk_forward_optimize' from 'core.optimize' (/home/isaac_bluestein1890/trading-bot/core/optimize.py)
+Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/auto_backtest.py", line 4, in <module>
+    from core.optimize import walk_forward_optimize
+ImportError: cannot import name 'walk_forward_optimize' from 'core.optimize' (/home/isaac_bluestein1890/trading-bot/core/optimize.py)
+Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/auto_backtest.py", line 4, in <module>
+    from core.optimize import walk_forward_optimize
+ImportError: cannot import name 'walk_forward_optimize' from 'core.optimize' (/home/isaac_bluestein1890/trading-bot/core/optimize.py)
+Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/auto_backtest.py", line 4, in <module>
+    from core.optimize import walk_forward_optimize
+ImportError: cannot import name 'walk_forward_optimize' from 'core.optimize' (/home/isaac_bluestein1890/trading-bot/core/optimize.py)
+Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/auto_backtest.py", line 4, in <module>
+    from core.optimize import walk_forward_optimize
+ImportError: cannot import name 'walk_forward_optimize' from 'core.optimize' (/home/isaac_bluestein1890/trading-bot/core/optimize.py)
+Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/auto_backtest.py", line 4, in <module>
+    from core.optimize import walk_forward_optimize
+ImportError: cannot import name 'walk_forward_optimize' from 'core.optimize' (/home/isaac_bluestein1890/trading-bot/core/optimize.py)
+Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/auto_backtest.py", line 4, in <module>
+    from core.optimize import walk_forward_optimize
+ImportError: cannot import name 'walk_forward_optimize' from 'core.optimize' (/home/isaac_bluestein1890/trading-bot/core/optimize.py)
+Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/auto_backtest.py", line 4, in <module>
+    from core.optimize import walk_forward_optimize
+ImportError: cannot import name 'walk_forward_optimize' from 'core.optimize' (/home/isaac_bluestein1890/trading-bot/core/optimize.py)
+Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/auto_backtest.py", line 4, in <module>
+    from core.optimize import walk_forward_optimize
+ImportError: cannot import name 'walk_forward_optimize' from 'core.optimize' (/home/isaac_bluestein1890/trading-bot/core/optimize.py)
+Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/auto_backtest.py", line 4, in <module>
+    from core.optimize import walk_forward_optimize
+ImportError: cannot import name 'walk_forward_optimize' from 'core.optimize' (/home/isaac_bluestein1890/trading-bot/core/optimize.py)
+Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/auto_backtest.py", line 4, in <module>
+    from core.optimize import walk_forward_optimize
+ImportError: cannot import name 'walk_forward_optimize' from 'core.optimize' (/home/isaac_bluestein1890/trading-bot/core/optimize.py)
+Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/auto_backtest.py", line 4, in <module>
+    from core.optimize import walk_forward_optimize
+ImportError: cannot import name 'walk_forward_optimize' from 'core.optimize' (/home/isaac_bluestein1890/trading-bot/core/optimize.py)
+Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/auto_backtest.py", line 4, in <module>
+    from core.optimize import walk_forward_optimize
+ImportError: cannot import name 'walk_forward_optimize' from 'core.optimize' (/home/isaac_bluestein1890/trading-bot/core/optimize.py)
+Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/auto_backtest.py", line 4, in <module>
+    from core.optimize import walk_forward_optimize
+ImportError: cannot import name 'walk_forward_optimize' from 'core.optimize' (/home/isaac_bluestein1890/trading-bot/core/optimize.py)
+Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/auto_backtest.py", line 4, in <module>
+    from core.optimize import walk_forward_optimize
+ImportError: cannot import name 'walk_forward_optimize' from 'core.optimize' (/home/isaac_bluestein1890/trading-bot/core/optimize.py)
+Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/auto_backtest.py", line 4, in <module>
+    from core.optimize import walk_forward_optimize
+ImportError: cannot import name 'walk_forward_optimize' from 'core.optimize' (/home/isaac_bluestein1890/trading-bot/core/optimize.py)
+Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/auto_backtest.py", line 4, in <module>
+    from core.optimize import walk_forward_optimize
+ImportError: cannot import name 'walk_forward_optimize' from 'core.optimize' (/home/isaac_bluestein1890/trading-bot/core/optimize.py)
+Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/auto_backtest.py", line 4, in <module>
+    from core.optimize import walk_forward_optimize
+ImportError: cannot import name 'walk_forward_optimize' from 'core.optimize' (/home/isaac_bluestein1890/trading-bot/core/optimize.py)
+Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/auto_backtest.py", line 4, in <module>
+    from core.optimize import walk_forward_optimize
+ImportError: cannot import name 'walk_forward_optimize' from 'core.optimize' (/home/isaac_bluestein1890/trading-bot/core/optimize.py)
+Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/auto_backtest.py", line 4, in <module>
+    from core.optimize import walk_forward_optimize
+ImportError: cannot import name 'walk_forward_optimize' from 'core.optimize' (/home/isaac_bluestein1890/trading-bot/core/optimize.py)
+Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/auto_backtest.py", line 4, in <module>
+    from core.optimize import walk_forward_optimize
+ImportError: cannot import name 'walk_forward_optimize' from 'core.optimize' (/home/isaac_bluestein1890/trading-bot/core/optimize.py)
+Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/auto_backtest.py", line 4, in <module>
+    from core.optimize import walk_forward_optimize
+ImportError: cannot import name 'walk_forward_optimize' from 'core.optimize' (/home/isaac_bluestein1890/trading-bot/core/optimize.py)
+Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/auto_backtest.py", line 4, in <module>
+    from core.optimize import walk_forward_optimize
+ImportError: cannot import name 'walk_forward_optimize' from 'core.optimize' (/home/isaac_bluestein1890/trading-bot/core/optimize.py)
+Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/auto_backtest.py", line 4, in <module>
+    from core.optimize import walk_forward_optimize
+ImportError: cannot import name 'walk_forward_optimize' from 'core.optimize' (/home/isaac_bluestein1890/trading-bot/core/optimize.py)
+Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/auto_backtest.py", line 4, in <module>
+    from core.optimize import walk_forward_optimize
+ImportError: cannot import name 'walk_forward_optimize' from 'core.optimize' (/home/isaac_bluestein1890/trading-bot/core/optimize.py)
+Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/auto_backtest.py", line 4, in <module>
+    from core.optimize import walk_forward_optimize
+ImportError: cannot import name 'walk_forward_optimize' from 'core.optimize' (/home/isaac_bluestein1890/trading-bot/core/optimize.py)
+Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/auto_backtest.py", line 4, in <module>
+    from core.optimize import walk_forward_optimize
+ImportError: cannot import name 'walk_forward_optimize' from 'core.optimize' (/home/isaac_bluestein1890/trading-bot/core/optimize.py)
+Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/auto_backtest.py", line 4, in <module>
+    from core.optimize import walk_forward_optimize
+ImportError: cannot import name 'walk_forward_optimize' from 'core.optimize' (/home/isaac_bluestein1890/trading-bot/core/optimize.py)
+Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/auto_backtest.py", line 4, in <module>
+    from core.optimize import walk_forward_optimize
+ImportError: cannot import name 'walk_forward_optimize' from 'core.optimize' (/home/isaac_bluestein1890/trading-bot/core/optimize.py)
+Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/auto_backtest.py", line 4, in <module>
+    from core.optimize import walk_forward_optimize
+ImportError: cannot import name 'walk_forward_optimize' from 'core.optimize' (/home/isaac_bluestein1890/trading-bot/core/optimize.py)
+Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/auto_backtest.py", line 4, in <module>
+    from core.optimize import walk_forward_optimize
+ImportError: cannot import name 'walk_forward_optimize' from 'core.optimize' (/home/isaac_bluestein1890/trading-bot/core/optimize.py)
+Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/auto_backtest.py", line 4, in <module>
+    from core.optimize import walk_forward_optimize
+ImportError: cannot import name 'walk_forward_optimize' from 'core.optimize' (/home/isaac_bluestein1890/trading-bot/core/optimize.py)
+Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/auto_backtest.py", line 4, in <module>
+    from core.optimize import walk_forward_optimize
+ImportError: cannot import name 'walk_forward_optimize' from 'core.optimize' (/home/isaac_bluestein1890/trading-bot/core/optimize.py)
+Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/auto_backtest.py", line 4, in <module>
+    from core.optimize import walk_forward_optimize
+ImportError: cannot import name 'walk_forward_optimize' from 'core.optimize' (/home/isaac_bluestein1890/trading-bot/core/optimize.py)
+Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/auto_backtest.py", line 4, in <module>
+    from core.optimize import walk_forward_optimize
+ImportError: cannot import name 'walk_forward_optimize' from 'core.optimize' (/home/isaac_bluestein1890/trading-bot/core/optimize.py)
+Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/auto_backtest.py", line 4, in <module>
+    from core.optimize import walk_forward_optimize
+ImportError: cannot import name 'walk_forward_optimize' from 'core.optimize' (/home/isaac_bluestein1890/trading-bot/core/optimize.py)
+Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/auto_backtest.py", line 4, in <module>
+    from core.optimize import walk_forward_optimize
+ImportError: cannot import name 'walk_forward_optimize' from 'core.optimize' (/home/isaac_bluestein1890/trading-bot/core/optimize.py)
+Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/auto_backtest.py", line 4, in <module>
+    from core.optimize import walk_forward_optimize
+ImportError: cannot import name 'walk_forward_optimize' from 'core.optimize' (/home/isaac_bluestein1890/trading-bot/core/optimize.py)
+Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/auto_backtest.py", line 4, in <module>
+    from core.optimize import walk_forward_optimize
+ImportError: cannot import name 'walk_forward_optimize' from 'core.optimize' (/home/isaac_bluestein1890/trading-bot/core/optimize.py)
+Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/auto_backtest.py", line 4, in <module>
+    from core.optimize import walk_forward_optimize
+ImportError: cannot import name 'walk_forward_optimize' from 'core.optimize' (/home/isaac_bluestein1890/trading-bot/core/optimize.py)
+Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/auto_backtest.py", line 4, in <module>
+    from core.optimize import walk_forward_optimize
+ImportError: cannot import name 'walk_forward_optimize' from 'core.optimize' (/home/isaac_bluestein1890/trading-bot/core/optimize.py)
+Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/auto_backtest.py", line 4, in <module>
+    from core.optimize import walk_forward_optimize
+ImportError: cannot import name 'walk_forward_optimize' from 'core.optimize' (/home/isaac_bluestein1890/trading-bot/core/optimize.py)
+Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/auto_backtest.py", line 4, in <module>
+    from core.optimize import walk_forward_optimize
+ImportError: cannot import name 'walk_forward_optimize' from 'core.optimize' (/home/isaac_bluestein1890/trading-bot/core/optimize.py)
+Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/auto_backtest.py", line 4, in <module>
+    from core.optimize import walk_forward_optimize
+ImportError: cannot import name 'walk_forward_optimize' from 'core.optimize' (/home/isaac_bluestein1890/trading-bot/core/optimize.py)
+Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/auto_backtest.py", line 4, in <module>
+    from core.optimize import walk_forward_optimize
+ImportError: cannot import name 'walk_forward_optimize' from 'core.optimize' (/home/isaac_bluestein1890/trading-bot/core/optimize.py)
+Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/auto_backtest.py", line 4, in <module>
+    from core.optimize import walk_forward_optimize
+ImportError: cannot import name 'walk_forward_optimize' from 'core.optimize' (/home/isaac_bluestein1890/trading-bot/core/optimize.py)
+Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/auto_backtest.py", line 4, in <module>
+    from core.optimize import walk_forward_optimize
+ImportError: cannot import name 'walk_forward_optimize' from 'core.optimize' (/home/isaac_bluestein1890/trading-bot/core/optimize.py)
+Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/auto_backtest.py", line 4, in <module>
+    from core.optimize import walk_forward_optimize
+ImportError: cannot import name 'walk_forward_optimize' from 'core.optimize' (/home/isaac_bluestein1890/trading-bot/core/optimize.py)
+Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/auto_backtest.py", line 4, in <module>
+    from core.optimize import walk_forward_optimize
+ImportError: cannot import name 'walk_forward_optimize' from 'core.optimize' (/home/isaac_bluestein1890/trading-bot/core/optimize.py)
+Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/auto_backtest.py", line 4, in <module>
+    from core.optimize import walk_forward_optimize
+ImportError: cannot import name 'walk_forward_optimize' from 'core.optimize' (/home/isaac_bluestein1890/trading-bot/core/optimize.py)
+Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/auto_backtest.py", line 4, in <module>
+    from core.optimize import walk_forward_optimize
+ImportError: cannot import name 'walk_forward_optimize' from 'core.optimize' (/home/isaac_bluestein1890/trading-bot/core/optimize.py)
+Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/auto_backtest.py", line 4, in <module>
+    from core.optimize import walk_forward_optimize
+ImportError: cannot import name 'walk_forward_optimize' from 'core.optimize' (/home/isaac_bluestein1890/trading-bot/core/optimize.py)
+Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/auto_backtest.py", line 4, in <module>
+    from core.optimize import walk_forward_optimize
+ImportError: cannot import name 'walk_forward_optimize' from 'core.optimize' (/home/isaac_bluestein1890/trading-bot/core/optimize.py)

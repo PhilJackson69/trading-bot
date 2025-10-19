@@ -1,0 +1,10 @@
+timestamp,ticker,option_type,expiry,strike,action,contracts,ask_price,total_cost,entry_time,exit_time,asset_class,account_balance,status,notes
+2025-07-22 06:52:39.346341,AAPL,long_call,,,buy_to_open,0,,,,,options,10000,fail,No option found
+2025-07-22 06:52:39.920968,TSLA,long_put,,,buy_to_open,0,,,,,options,10000,fail,No option found
+2025-07-22 06:52:40.469798,NVDA,long_call,,,buy_to_open,0,,,,,options,10000,fail,No option found
+2025-07-22 13:30:06.429141,AAPL,long_call,,,buy_to_open,0,,,,,options,10000,fail,No option found
+2025-07-22 13:30:06.465213,AAPL,long_call,,,buy_to_open,0,,,,,options,10000,fail,No option found
+2025-07-22 13:30:07.018566,TSLA,long_put,,,buy_to_open,0,,,,,options,10000,fail,No option found
+2025-07-22 13:30:07.152674,TSLA,long_put,,,buy_to_open,0,,,,,options,10000,fail,No option found
+2025-07-22 13:30:07.605498,NVDA,long_call,,,buy_to_open,0,,,,,options,10000,fail,No option found
+2025-07-22 13:30:07.768107,NVDA,long_call,,,buy_to_open,0,,,,,options,10000,fail,No option found

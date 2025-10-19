@@ -1,0 +1,1037 @@
+DEBUG:yfinance:Entering download()
+/home/isaac_bluestein1890/trading-bot/core/data.py:11: FutureWarning: YF.download() has changed argument auto_adjust default to True
+  raw_data = yf.download(
+DEBUG:yfinance:Disabling multithreading because DEBUG logging enabled
+DEBUG:yfinance: Entering history()
+DEBUG:peewee:('CREATE TABLE IF NOT EXISTS "_tz_kv" ("key" VARCHAR(255) NOT NULL PRIMARY KEY, "value" VARCHAR(255)) WITHOUT ROWID', [])
+DEBUG:peewee:('SELECT "t1"."key", "t1"."value" FROM "_tz_kv" AS "t1" WHERE ("t1"."key" = ?) LIMIT ? OFFSET ?', ['AAPL', 1, 0])
+DEBUG:yfinance:  Entering history()
+DEBUG:yfinance:AAPL: Yahoo GET parameters: {'range': '252d', 'interval': '1d', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+DEBUG:yfinance:   Entering get()
+DEBUG:yfinance:    Entering _make_request()
+DEBUG:yfinance:url=https://query2.finance.yahoo.com/v8/finance/chart/AAPL
+DEBUG:yfinance:params={'range': '252d', 'interval': '1d', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+DEBUG:yfinance:     Entering _get_cookie_and_crumb()
+DEBUG:yfinance:cookie_mode = 'basic'
+DEBUG:yfinance:      Entering _get_cookie_and_crumb_basic()
+DEBUG:yfinance:       Entering _get_cookie_basic()
+DEBUG:yfinance:        Entering _load_cookie_curlCffi()
+DEBUG:peewee:('CREATE TABLE IF NOT EXISTS "_cookieschema" ("strategy" VARCHAR(255) NOT NULL PRIMARY KEY, "fetch_date" DATETIME NOT NULL, "cookie_bytes" BLOB NOT NULL) WITHOUT ROWID', [])
+DEBUG:peewee:('SELECT "t1"."strategy", "t1"."fetch_date", "t1"."cookie_bytes" FROM "_cookieschema" AS "t1" WHERE ("t1"."strategy" = ?) LIMIT ? OFFSET ?', ['curlCffi', 1, 0])
+DEBUG:yfinance:        Exiting _load_cookie_curlCffi()
+DEBUG:yfinance:reusing persistent cookie
+DEBUG:yfinance:       Exiting _get_cookie_basic()
+DEBUG:yfinance:       Entering _get_crumb_basic()
+DEBUG:yfinance:        Entering _get_cookie_basic()
+DEBUG:yfinance:reusing cookie
+DEBUG:yfinance:        Exiting _get_cookie_basic()
+DEBUG:yfinance:crumb = 'M0aBUK9ZIg3'
+DEBUG:yfinance:       Exiting _get_crumb_basic()
+DEBUG:yfinance:      Exiting _get_cookie_and_crumb_basic()
+DEBUG:yfinance:     Exiting _get_cookie_and_crumb()
+DEBUG:yfinance:response code=200
+DEBUG:yfinance:    Exiting _make_request()
+DEBUG:yfinance:   Exiting get()
+DEBUG:yfinance:AAPL: yfinance received OHLC data: 2024-07-18 13:30:00 -> 2025-07-21 13:30:00
+DEBUG:yfinance:AAPL: OHLC after cleaning: 2024-07-18 09:30:00-04:00 -> 2025-07-21 09:30:00-04:00
+DEBUG:yfinance:AAPL: OHLC after combining events: 2024-07-18 00:00:00-04:00 -> 2025-07-21 00:00:00-04:00
+DEBUG:yfinance:AAPL: yfinance returning OHLC: 2024-07-18 00:00:00-04:00 -> 2025-07-21 00:00:00-04:00
+DEBUG:yfinance:  Exiting history()
+DEBUG:yfinance: Exiting history()
+DEBUG:yfinance:Exiting download()
+DEBUG:core.data:📊 Raw columns for AAPL:
+MultiIndex([('AAPL',   'Open'),
+            ('AAPL',   'High'),
+            ('AAPL',    'Low'),
+            ('AAPL',  'Close'),
+            ('AAPL', 'Volume')],
+           names=['Ticker', 'Price'])
+DEBUG:core.data:✅ Flattened MultiIndex columns for AAPL: ['Open', 'High', 'Low', 'Close', 'Volume']
+DEBUG:core.data:✅ Cleaned DataFrame head for AAPL:
+        date        open        high         low       close    volume
+0 2024-07-18  229.208071  229.367329  221.235362  223.136459  66034600
+1 2024-07-19  223.773474  225.744253  222.240634  223.265839  49151500
+2 2024-07-22  225.953286  226.719706  222.051535  222.917496  48201800
+3 2024-07-23  223.325565  225.883609  221.643430  223.962585  39960300
+4 2024-07-24  222.957296  223.753575  216.119280  217.522705  61777600
+/home/isaac_bluestein1890/trading-bot/core/optimize.py:27: FutureWarning: Series.fillna with 'method' is deprecated and will raise in a future version. Use obj.ffill() or obj.bfill() instead.
+  df['ATR'] = tr.rolling(atr_period).mean().fillna(method='bfill')
+[WARN] Using fallback tickers: [Errno 2] No such file or directory: 'data/short_interest.csv'
+
+[INFO] Processing AAPL
+[ema] SL: 0.8, TP: 0.025 | Return: -0.02, Sharpe: -1.03
+[ema] SL: 0.8, TP: 0.03 | Return: 0.01, Sharpe: 0.38
+[ema] SL: 0.8, TP: 0.04 | Return: -0.03, Sharpe: -1.49
+[ema] SL: 0.8, TP: 0.05 | Return: -0.03, Sharpe: -1.20
+[ema] SL: 0.8, TP: 0.08 | Return: 0.05, Sharpe: 1.47
+[ema] SL: 0.8, TP: 0.1 | Return: 0.09, Sharpe: 2.52
+[ema] SL: 1, TP: 0.025 | Return: 0.02, Sharpe: 1.26
+[ema] SL: 1, TP: 0.03 | Return: 0.04, Sharpe: 2.68
+[ema] SL: 1, TP: 0.04 | Return: 0.03, Sharpe: 1.76
+[ema] SL: 1, TP: 0.05 | Return: 0.05, Sharpe: 2.39
+[ema] SL: 1, TP: 0.08 | Return: 0.07, Sharpe: 2.64
+[ema] SL: 1, TP: 0.1 | Return: 0.12, Sharpe: 3.72
+[ema] SL: 1.2, TP: 0.025 | Return: -0.00, Sharpe: -0.16
+[ema] SL: 1.2, TP: 0.03 | Return: 0.02, Sharpe: 1.26
+[ema] SL: 1.2, TP: 0.04 | Return: 0.01, Sharpe: 0.45
+[ema] SL: 1.2, TP: 0.05 | Return: 0.02, Sharpe: 1.13
+[ema] SL: 1.2, TP: 0.08 | Return: 0.04, Sharpe: 1.55
+[ema] SL: 1.2, TP: 0.1 | Return: 0.07, Sharpe: 2.76
+[ema] SL: 1.5, TP: 0.025 | Return: 0.00, Sharpe: 0.25
+[ema] SL: 1.5, TP: 0.03 | Return: 0.02, Sharpe: 1.67
+[ema] SL: 1.5, TP: 0.04 | Return: 0.01, Sharpe: 0.95
+[ema] SL: 1.5, TP: 0.05 | Return: 0.02, Sharpe: 1.29
+[ema] SL: 1.5, TP: 0.08 | Return: 0.03, Sharpe: 1.50
+[ema] SL: 1.5, TP: 0.1 | Return: 0.06, Sharpe: 2.68
+[ema] SL: 2, TP: 0.025 | Return: -0.02, Sharpe: -1.92
+[ema] SL: 2, TP: 0.03 | Return: -0.01, Sharpe: -0.56
+[ema] SL: 2, TP: 0.04 | Return: -0.01, Sharpe: -0.88
+[ema] SL: 2, TP: 0.05 | Return: -0.01, Sharpe: -0.51
+[ema] SL: 2, TP: 0.08 | Return: -0.00, Sharpe: -0.22
+[ema] SL: 2, TP: 0.1 | Return: 0.02, Sharpe: 1.10
+[ema] SL: 3, TP: 0.025 | Return: -0.04, Sharpe: -4.65
+[ema] SL: 3, TP: 0.03 | Return: -0.03, Sharpe: -3.47
+[ema] SL: 3, TP: 0.04 | Return: -0.04, Sharpe: -3.57
+[ema] SL: 3, TP: 0.05 | Return: -0.03, Sharpe: -3.20
+[ema] SL: 3, TP: 0.08 | Return: -0.02, Sharpe: -1.70
+[ema] SL: 3, TP: 0.1 | Return: -0.01, Sharpe: -0.37
+[macd_rsi] SL: 0.8, TP: 0.025 | Return: -0.01, Sharpe: 0.00
+[macd_rsi] SL: 0.8, TP: 0.03 | Return: -0.01, Sharpe: 0.00
+[macd_rsi] SL: 0.8, TP: 0.04 | Return: -0.01, Sharpe: 0.00
+[macd_rsi] SL: 0.8, TP: 0.05 | Return: -0.01, Sharpe: 0.00
+[macd_rsi] SL: 0.8, TP: 0.08 | Return: -0.01, Sharpe: 0.00
+[macd_rsi] SL: 0.8, TP: 0.1 | Return: -0.01, Sharpe: 0.00
+[macd_rsi] SL: 1, TP: 0.025 | Return: 0.02, Sharpe: 0.00
+[macd_rsi] SL: 1, TP: 0.03 | Return: 0.03, Sharpe: 0.00
+[macd_rsi] SL: 1, TP: 0.04 | Return: 0.03, Sharpe: 0.00
+[macd_rsi] SL: 1, TP: 0.05 | Return: 0.04, Sharpe: 0.00
+[macd_rsi] SL: 1, TP: 0.08 | Return: 0.00, Sharpe: 0.00
+[macd_rsi] SL: 1, TP: 0.1 | Return: 0.00, Sharpe: 0.00
+[macd_rsi] SL: 1.2, TP: 0.025 | Return: 0.02, Sharpe: 0.00
+[macd_rsi] SL: 1.2, TP: 0.03 | Return: 0.02, Sharpe: 0.00
+[macd_rsi] SL: 1.2, TP: 0.04 | Return: 0.03, Sharpe: 0.00
+[macd_rsi] SL: 1.2, TP: 0.05 | Return: 0.04, Sharpe: 0.00
+[macd_rsi] SL: 1.2, TP: 0.08 | Return: 0.00, Sharpe: 0.00
+[macd_rsi] SL: 1.2, TP: 0.1 | Return: 0.00, Sharpe: 0.00
+[macd_rsi] SL: 1.5, TP: 0.025 | Return: 0.01, Sharpe: 0.00
+[macd_rsi] SL: 1.5, TP: 0.03 | Return: 0.02, Sharpe: 0.00
+[macd_rsi] SL: 1.5, TP: 0.04 | Return: 0.02, Sharpe: 0.00
+[macd_rsi] SL: 1.5, TP: 0.05 | Return: 0.03, Sharpe: 0.00
+[macd_rsi] SL: 1.5, TP: 0.08 | Return: 0.00, Sharpe: 0.00
+[macd_rsi] SL: 1.5, TP: 0.1 | Return: 0.00, Sharpe: 0.00
+[macd_rsi] SL: 2, TP: 0.025 | Return: 0.01, Sharpe: 0.00
+[macd_rsi] SL: 2, TP: 0.03 | Return: 0.01, Sharpe: 0.00
+[macd_rsi] SL: 2, TP: 0.04 | Return: 0.02, Sharpe: 0.00
+[macd_rsi] SL: 2, TP: 0.05 | Return: 0.02, Sharpe: 0.00
+[macd_rsi] SL: 2, TP: 0.08 | Return: 0.00, Sharpe: 0.00
+[macd_rsi] SL: 2, TP: 0.1 | Return: 0.00, Sharpe: 0.00
+[macd_rsi] SL: 3, TP: 0.025 | Return: 0.01, Sharpe: 0.00
+[macd_rsi] SL: 3, TP: 0.03 | Return: 0.01, Sharpe: 0.00
+[macd_rsi] SL: 3, TP: 0.04 | Return: 0.01, Sharpe: 0.00
+[macd_rsi] SL: 3, TP: 0.05 | Return: 0.01, Sharpe: 0.00
+[macd_rsi] SL: 3, TP: 0.08 | Return: 0.00, Sharpe: 0.00
+[macd_rsi] SL: 3, TP: 0.1 | Return: 0.00, Sharpe: 0.00
+[rsi_reversal] SL: 0.8, TP: 0.025 | Return: -0.03, Sharpe: -0.45
+[rsi_reversal] SL: 0.8, TP: 0.03 | Return: 0.03, Sharpe: 0.54
+[rsi_reversal] SL: 0.8, TP: 0.04 | Return: 0.12, Sharpe: 1.62
+[rsi_reversal] SL: 0.8, TP: 0.05 | Return: 0.26, Sharpe: 3.04
+[rsi_reversal] SL: 0.8, TP: 0.08 | Return: 0.18, Sharpe: 1.62
+[rsi_reversal] SL: 0.8, TP: 0.1 | Return: 0.31, Sharpe: 2.43
+[rsi_reversal] SL: 1, TP: 0.025 | Return: -0.08, Sharpe: -1.69
+[rsi_reversal] SL: 1, TP: 0.03 | Return: -0.04, Sharpe: -0.68
+[rsi_reversal] SL: 1, TP: 0.04 | Return: 0.03, Sharpe: 0.45
+[rsi_reversal] SL: 1, TP: 0.05 | Return: 0.14, Sharpe: 1.96
+[rsi_reversal] SL: 1, TP: 0.08 | Return: 0.08, Sharpe: 0.85
+[rsi_reversal] SL: 1, TP: 0.1 | Return: 0.19, Sharpe: 1.75
+[rsi_reversal] SL: 1.2, TP: 0.025 | Return: -0.08, Sharpe: -1.72
+[rsi_reversal] SL: 1.2, TP: 0.03 | Return: -0.03, Sharpe: -0.68
+[rsi_reversal] SL: 1.2, TP: 0.04 | Return: -0.00, Sharpe: -0.02
+[rsi_reversal] SL: 1.2, TP: 0.05 | Return: 0.10, Sharpe: 1.55
+[rsi_reversal] SL: 1.2, TP: 0.08 | Return: 0.06, Sharpe: 0.69
+[rsi_reversal] SL: 1.2, TP: 0.1 | Return: 0.16, Sharpe: 1.68
+[rsi_reversal] SL: 1.5, TP: 0.025 | Return: -0.02, Sharpe: -0.48
+[rsi_reversal] SL: 1.5, TP: 0.03 | Return: 0.03, Sharpe: 0.61
+[rsi_reversal] SL: 1.5, TP: 0.04 | Return: 0.07, Sharpe: 1.35
+[rsi_reversal] SL: 1.5, TP: 0.05 | Return: 0.18, Sharpe: 2.93
+[rsi_reversal] SL: 1.5, TP: 0.08 | Return: 0.06, Sharpe: 0.87
+[rsi_reversal] SL: 1.5, TP: 0.1 | Return: 0.16, Sharpe: 1.90
+[rsi_reversal] SL: 2, TP: 0.025 | Return: -0.02, Sharpe: -0.59
+[rsi_reversal] SL: 2, TP: 0.03 | Return: 0.02, Sharpe: 0.51
+[rsi_reversal] SL: 2, TP: 0.04 | Return: 0.09, Sharpe: 2.06
+[rsi_reversal] SL: 2, TP: 0.05 | Return: 0.19, Sharpe: 3.68
+[rsi_reversal] SL: 2, TP: 0.08 | Return: 0.09, Sharpe: 1.43
+[rsi_reversal] SL: 2, TP: 0.1 | Return: 0.17, Sharpe: 2.39
+[rsi_reversal] SL: 3, TP: 0.025 | Return: -0.04, Sharpe: -1.15
+[rsi_reversal] SL: 3, TP: 0.03 | Return: -0.00, Sharpe: -0.10
+[rsi_reversal] SL: 3, TP: 0.04 | Return: 0.05, Sharpe: 1.36
+[rsi_reversal] SL: 3, TP: 0.05 | Return: 0.12, Sharpe: 3.01
+[rsi_reversal] SL: 3, TP: 0.08 | Return: 0.05, Sharpe: 0.89
+[rsi_reversal] SL: 3, TP: 0.1 | Return: 0.11, Sharpe: 1.94
+[volume_spike] SL: 0.8, TP: 0.025 | Return: -0.00, Sharpe: -0.90
+[volume_spike] SL: 0.8, TP: 0.03 | Return: 0.00, Sharpe: 0.54
+[volume_spike] SL: 0.8, TP: 0.04 | Return: 0.01, Sharpe: 2.79
+[volume_spike] SL: 0.8, TP: 0.05 | Return: 0.02, Sharpe: 4.46
+[volume_spike] SL: 0.8, TP: 0.08 | Return: 0.06, Sharpe: 7.60
+[volume_spike] SL: 0.8, TP: 0.1 | Return: 0.08, Sharpe: 8.88
+[volume_spike] SL: 1, TP: 0.025 | Return: -0.01, Sharpe: -2.65
+[volume_spike] SL: 1, TP: 0.03 | Return: -0.00, Sharpe: -1.22
+[volume_spike] SL: 1, TP: 0.04 | Return: 0.00, Sharpe: 1.05
+[volume_spike] SL: 1, TP: 0.05 | Return: 0.01, Sharpe: 2.79
+[volume_spike] SL: 1, TP: 0.08 | Return: 0.04, Sharpe: 6.18
+[volume_spike] SL: 1, TP: 0.1 | Return: 0.06, Sharpe: 7.60
+[volume_spike] SL: 1.2, TP: 0.025 | Return: -0.01, Sharpe: -4.03
+[volume_spike] SL: 1.2, TP: 0.03 | Return: -0.01, Sharpe: -2.65
+[volume_spike] SL: 1.2, TP: 0.04 | Return: -0.00, Sharpe: -0.39
+[volume_spike] SL: 1.2, TP: 0.05 | Return: 0.01, Sharpe: 1.37
+[volume_spike] SL: 1.2, TP: 0.08 | Return: 0.03, Sharpe: 4.92
+[volume_spike] SL: 1.2, TP: 0.1 | Return: 0.04, Sharpe: 6.45
+[volume_spike] SL: 1.5, TP: 0.025 | Return: 0.00, Sharpe: 1.60
+[volume_spike] SL: 1.5, TP: 0.03 | Return: 0.01, Sharpe: 3.02
+[volume_spike] SL: 1.5, TP: 0.04 | Return: 0.01, Sharpe: 5.41
+[volume_spike] SL: 1.5, TP: 0.05 | Return: 0.02, Sharpe: 7.35
+[volume_spike] SL: 1.5, TP: 0.08 | Return: 0.03, Sharpe: 7.18
+[volume_spike] SL: 1.5, TP: 0.1 | Return: 0.04, Sharpe: 8.51
+[volume_spike] SL: 2, TP: 0.025 | Return: -0.00, Sharpe: -0.44
+[volume_spike] SL: 2, TP: 0.03 | Return: 0.00, Sharpe: 0.82
+[volume_spike] SL: 2, TP: 0.04 | Return: 0.01, Sharpe: 3.02
+[volume_spike] SL: 2, TP: 0.05 | Return: 0.01, Sharpe: 4.86
+[volume_spike] SL: 2, TP: 0.08 | Return: 0.02, Sharpe: 5.38
+[volume_spike] SL: 2, TP: 0.1 | Return: 0.03, Sharpe: 6.86
+DEBUG:yfinance:Entering download()
+/home/isaac_bluestein1890/trading-bot/core/data.py:11: FutureWarning: YF.download() has changed argument auto_adjust default to True
+  raw_data = yf.download(
+DEBUG:yfinance:Disabling multithreading because DEBUG logging enabled
+DEBUG:yfinance: Entering history()
+DEBUG:peewee:('SELECT "t1"."key", "t1"."value" FROM "_tz_kv" AS "t1" WHERE ("t1"."key" = ?) LIMIT ? OFFSET ?', ['MSFT', 1, 0])
+DEBUG:yfinance:  Entering history()
+DEBUG:yfinance:MSFT: Yahoo GET parameters: {'range': '252d', 'interval': '1d', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+DEBUG:yfinance:   Entering get()
+DEBUG:yfinance:    Entering _make_request()
+DEBUG:yfinance:url=https://query2.finance.yahoo.com/v8/finance/chart/MSFT
+DEBUG:yfinance:params={'range': '252d', 'interval': '1d', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+DEBUG:yfinance:     Entering _get_cookie_and_crumb()
+DEBUG:yfinance:cookie_mode = 'basic'
+DEBUG:yfinance:      Entering _get_cookie_and_crumb_basic()
+DEBUG:yfinance:       Entering _get_cookie_basic()
+DEBUG:yfinance:reusing cookie
+DEBUG:yfinance:       Exiting _get_cookie_basic()
+DEBUG:yfinance:       Entering _get_crumb_basic()
+DEBUG:yfinance:reusing crumb
+DEBUG:yfinance:       Exiting _get_crumb_basic()
+DEBUG:yfinance:      Exiting _get_cookie_and_crumb_basic()
+DEBUG:yfinance:     Exiting _get_cookie_and_crumb()
+DEBUG:yfinance:response code=200
+DEBUG:yfinance:    Exiting _make_request()
+DEBUG:yfinance:   Exiting get()
+DEBUG:yfinance:MSFT: yfinance received OHLC data: 2024-07-18 13:30:00 -> 2025-07-21 13:30:00
+DEBUG:yfinance:MSFT: OHLC after cleaning: 2024-07-18 09:30:00-04:00 -> 2025-07-21 09:30:00-04:00
+DEBUG:yfinance:MSFT: OHLC after combining events: 2024-07-18 00:00:00-04:00 -> 2025-07-21 00:00:00-04:00
+DEBUG:yfinance:MSFT: yfinance returning OHLC: 2024-07-18 00:00:00-04:00 -> 2025-07-21 00:00:00-04:00
+DEBUG:yfinance:  Exiting history()
+DEBUG:yfinance: Exiting history()
+DEBUG:yfinance:Exiting download()
+DEBUG:core.data:📊 Raw columns for MSFT:
+MultiIndex([('MSFT',   'Open'),
+            ('MSFT',   'High'),
+            ('MSFT',    'Low'),
+            ('MSFT',  'Close'),
+            ('MSFT', 'Volume')],
+           names=['Ticker', 'Price'])
+DEBUG:core.data:✅ Flattened MultiIndex columns for MSFT: ['Open', 'High', 'Low', 'Close', 'Volume']
+DEBUG:core.data:✅ Cleaned DataFrame head for MSFT:
+        date        open        high         low       close    volume
+0 2024-07-18  440.959174  441.266812  431.094801  437.019379  20794800
+1 2024-07-19  429.804711  437.783546  428.713074  433.784180  20940400
+2 2024-07-22  438.428611  441.217228  435.570519  439.569855  15808800
+3 2024-07-23  440.522518  444.978375  439.728617  441.465302  13107100
+4 2024-07-24  437.098796  438.120958  424.336627  425.636658  26805800
+/home/isaac_bluestein1890/trading-bot/core/optimize.py:27: FutureWarning: Series.fillna with 'method' is deprecated and will raise in a future version. Use obj.ffill() or obj.bfill() instead.
+  df['ATR'] = tr.rolling(atr_period).mean().fillna(method='bfill')
+[volume_spike] SL: 3, TP: 0.025 | Return: -0.01, Sharpe: -2.84
+[volume_spike] SL: 3, TP: 0.03 | Return: -0.00, Sharpe: -1.83
+[volume_spike] SL: 3, TP: 0.04 | Return: -0.00, Sharpe: -0.01
+[volume_spike] SL: 3, TP: 0.05 | Return: 0.00, Sharpe: 1.60
+[volume_spike] SL: 3, TP: 0.08 | Return: 0.01, Sharpe: 2.63
+[volume_spike] SL: 3, TP: 0.1 | Return: 0.01, Sharpe: 4.21
+[squeeze_breakout] SL: 0.8, TP: 0.025 | Return: -0.05, Sharpe: -2.69
+[squeeze_breakout] SL: 0.8, TP: 0.03 | Return: -0.03, Sharpe: -1.24
+[squeeze_breakout] SL: 0.8, TP: 0.04 | Return: -0.02, Sharpe: -0.89
+[squeeze_breakout] SL: 0.8, TP: 0.05 | Return: -0.01, Sharpe: -0.31
+[squeeze_breakout] SL: 0.8, TP: 0.08 | Return: 0.00, Sharpe: 0.12
+[squeeze_breakout] SL: 0.8, TP: 0.1 | Return: 0.05, Sharpe: 1.28
+[squeeze_breakout] SL: 1, TP: 0.025 | Return: -0.08, Sharpe: -4.52
+[squeeze_breakout] SL: 1, TP: 0.03 | Return: -0.06, Sharpe: -3.02
+[squeeze_breakout] SL: 1, TP: 0.04 | Return: -0.06, Sharpe: -2.60
+[squeeze_breakout] SL: 1, TP: 0.05 | Return: -0.05, Sharpe: -1.94
+[squeeze_breakout] SL: 1, TP: 0.08 | Return: -0.04, Sharpe: -1.31
+[squeeze_breakout] SL: 1, TP: 0.1 | Return: 0.00, Sharpe: 0.05
+[squeeze_breakout] SL: 1.2, TP: 0.025 | Return: -0.08, Sharpe: -5.22
+[squeeze_breakout] SL: 1.2, TP: 0.03 | Return: -0.06, Sharpe: -3.76
+[squeeze_breakout] SL: 1.2, TP: 0.04 | Return: -0.07, Sharpe: -3.41
+[squeeze_breakout] SL: 1.2, TP: 0.05 | Return: -0.06, Sharpe: -2.73
+[squeeze_breakout] SL: 1.2, TP: 0.08 | Return: -0.05, Sharpe: -2.08
+[squeeze_breakout] SL: 1.2, TP: 0.1 | Return: -0.02, Sharpe: -0.64
+[squeeze_breakout] SL: 1.5, TP: 0.025 | Return: -0.07, Sharpe: -4.99
+[squeeze_breakout] SL: 1.5, TP: 0.03 | Return: -0.06, Sharpe: -3.58
+[squeeze_breakout] SL: 1.5, TP: 0.04 | Return: -0.07, Sharpe: -3.97
+[squeeze_breakout] SL: 1.5, TP: 0.05 | Return: -0.06, Sharpe: -3.33
+[squeeze_breakout] SL: 1.5, TP: 0.08 | Return: -0.06, Sharpe: -2.77
+[squeeze_breakout] SL: 1.5, TP: 0.1 | Return: -0.03, Sharpe: -1.30
+[squeeze_breakout] SL: 2, TP: 0.025 | Return: -0.09, Sharpe: -7.11
+[squeeze_breakout] SL: 2, TP: 0.03 | Return: -0.08, Sharpe: -5.77
+[squeeze_breakout] SL: 2, TP: 0.04 | Return: -0.09, Sharpe: -6.24
+[squeeze_breakout] SL: 2, TP: 0.05 | Return: -0.09, Sharpe: -5.58
+[squeeze_breakout] SL: 2, TP: 0.08 | Return: -0.09, Sharpe: -5.00
+[squeeze_breakout] SL: 2, TP: 0.1 | Return: -0.07, Sharpe: -3.35
+[squeeze_breakout] SL: 3, TP: 0.025 | Return: -0.07, Sharpe: -7.02
+[squeeze_breakout] SL: 3, TP: 0.03 | Return: -0.07, Sharpe: -5.96
+[squeeze_breakout] SL: 3, TP: 0.04 | Return: -0.08, Sharpe: -6.71
+[squeeze_breakout] SL: 3, TP: 0.05 | Return: -0.08, Sharpe: -6.16
+[squeeze_breakout] SL: 3, TP: 0.08 | Return: -0.06, Sharpe: -4.20
+[squeeze_breakout] SL: 3, TP: 0.1 | Return: -0.05, Sharpe: -2.90
+[RESULT] AAPL best: volume_spike | SL: 0.8, TP: 0.1, Sharpe: 8.88
+
+[INFO] Processing MSFT
+[ema] SL: 0.8, TP: 0.025 | Return: -0.03, Sharpe: -2.12
+[ema] SL: 0.8, TP: 0.03 | Return: -0.06, Sharpe: -3.55
+[ema] SL: 0.8, TP: 0.04 | Return: -0.09, Sharpe: -5.89
+[ema] SL: 0.8, TP: 0.05 | Return: -0.07, Sharpe: -3.95
+[ema] SL: 0.8, TP: 0.08 | Return: -0.02, Sharpe: -0.97
+[ema] SL: 0.8, TP: 0.1 | Return: 0.00, Sharpe: 0.11
+[ema] SL: 1, TP: 0.025 | Return: -0.02, Sharpe: -1.74
+[ema] SL: 1, TP: 0.03 | Return: -0.04, Sharpe: -2.98
+[ema] SL: 1, TP: 0.04 | Return: -0.07, Sharpe: -4.54
+[ema] SL: 1, TP: 0.05 | Return: -0.04, Sharpe: -2.68
+[ema] SL: 1, TP: 0.08 | Return: 0.01, Sharpe: 0.42
+[ema] SL: 1, TP: 0.1 | Return: 0.04, Sharpe: 1.60
+[ema] SL: 1.2, TP: 0.025 | Return: -0.04, Sharpe: -3.19
+[ema] SL: 1.2, TP: 0.03 | Return: -0.06, Sharpe: -4.47
+[ema] SL: 1.2, TP: 0.04 | Return: -0.08, Sharpe: -6.11
+[ema] SL: 1.2, TP: 0.05 | Return: -0.06, Sharpe: -4.19
+[ema] SL: 1.2, TP: 0.08 | Return: -0.02, Sharpe: -0.90
+[ema] SL: 1.2, TP: 0.1 | Return: 0.01, Sharpe: 0.39
+[ema] SL: 1.5, TP: 0.025 | Return: -0.03, Sharpe: -2.38
+[ema] SL: 1.5, TP: 0.03 | Return: -0.04, Sharpe: -3.45
+[ema] SL: 1.5, TP: 0.04 | Return: -0.06, Sharpe: -4.40
+[ema] SL: 1.5, TP: 0.05 | Return: -0.04, Sharpe: -2.58
+[ema] SL: 1.5, TP: 0.08 | Return: -0.02, Sharpe: -0.97
+[ema] SL: 1.5, TP: 0.1 | Return: 0.00, Sharpe: 0.24
+[ema] SL: 2, TP: 0.025 | Return: -0.02, Sharpe: -2.23
+[ema] SL: 2, TP: 0.03 | Return: -0.04, Sharpe: -3.26
+[ema] SL: 2, TP: 0.04 | Return: -0.05, Sharpe: -3.96
+[ema] SL: 2, TP: 0.05 | Return: -0.03, Sharpe: -2.19
+[ema] SL: 2, TP: 0.08 | Return: -0.01, Sharpe: -0.64
+[ema] SL: 2, TP: 0.1 | Return: 0.01, Sharpe: 0.38
+[ema] SL: 3, TP: 0.025 | Return: -0.04, Sharpe: -4.84
+[ema] SL: 3, TP: 0.03 | Return: -0.05, Sharpe: -5.51
+[ema] SL: 3, TP: 0.04 | Return: -0.06, Sharpe: -5.92
+[ema] SL: 3, TP: 0.05 | Return: -0.04, Sharpe: -4.24
+[ema] SL: 3, TP: 0.08 | Return: -0.03, Sharpe: -2.71
+[ema] SL: 3, TP: 0.1 | Return: -0.02, Sharpe: -1.67
+[macd_rsi] SL: 0.8, TP: 0.025 | Return: -0.44, Sharpe: -33.51
+[macd_rsi] SL: 0.8, TP: 0.03 | Return: -0.44, Sharpe: -33.51
+[macd_rsi] SL: 0.8, TP: 0.04 | Return: -0.44, Sharpe: -33.51
+[macd_rsi] SL: 0.8, TP: 0.05 | Return: -0.44, Sharpe: -33.51
+[macd_rsi] SL: 0.8, TP: 0.08 | Return: -0.44, Sharpe: -33.51
+[macd_rsi] SL: 0.8, TP: 0.1 | Return: -0.44, Sharpe: -33.51
+[macd_rsi] SL: 1, TP: 0.025 | Return: -0.45, Sharpe: -37.12
+[macd_rsi] SL: 1, TP: 0.03 | Return: -0.45, Sharpe: -37.12
+[macd_rsi] SL: 1, TP: 0.04 | Return: -0.45, Sharpe: -37.12
+[macd_rsi] SL: 1, TP: 0.05 | Return: -0.45, Sharpe: -37.12
+[macd_rsi] SL: 1, TP: 0.08 | Return: -0.45, Sharpe: -37.12
+[macd_rsi] SL: 1, TP: 0.1 | Return: -0.45, Sharpe: -37.12
+[macd_rsi] SL: 1.2, TP: 0.025 | Return: -0.45, Sharpe: -39.92
+[macd_rsi] SL: 1.2, TP: 0.03 | Return: -0.45, Sharpe: -39.92
+[macd_rsi] SL: 1.2, TP: 0.04 | Return: -0.45, Sharpe: -39.92
+[macd_rsi] SL: 1.2, TP: 0.05 | Return: -0.45, Sharpe: -39.92
+[macd_rsi] SL: 1.2, TP: 0.08 | Return: -0.45, Sharpe: -39.92
+[macd_rsi] SL: 1.2, TP: 0.1 | Return: -0.45, Sharpe: -39.92
+[macd_rsi] SL: 1.5, TP: 0.025 | Return: -0.44, Sharpe: -39.09
+[macd_rsi] SL: 1.5, TP: 0.03 | Return: -0.44, Sharpe: -39.09
+[macd_rsi] SL: 1.5, TP: 0.04 | Return: -0.44, Sharpe: -39.09
+[macd_rsi] SL: 1.5, TP: 0.05 | Return: -0.44, Sharpe: -39.09
+[macd_rsi] SL: 1.5, TP: 0.08 | Return: -0.44, Sharpe: -39.09
+[macd_rsi] SL: 1.5, TP: 0.1 | Return: -0.44, Sharpe: -39.09
+[macd_rsi] SL: 2, TP: 0.025 | Return: -0.39, Sharpe: -31.12
+[macd_rsi] SL: 2, TP: 0.03 | Return: -0.39, Sharpe: -31.12
+[macd_rsi] SL: 2, TP: 0.04 | Return: -0.39, Sharpe: -31.12
+[macd_rsi] SL: 2, TP: 0.05 | Return: -0.39, Sharpe: -31.12
+[macd_rsi] SL: 2, TP: 0.08 | Return: -0.39, Sharpe: -31.12
+[macd_rsi] SL: 2, TP: 0.1 | Return: -0.39, Sharpe: -31.12
+[macd_rsi] SL: 3, TP: 0.025 | Return: -0.36, Sharpe: -28.41
+[macd_rsi] SL: 3, TP: 0.03 | Return: -0.36, Sharpe: -28.41
+[macd_rsi] SL: 3, TP: 0.04 | Return: -0.36, Sharpe: -28.41
+[macd_rsi] SL: 3, TP: 0.05 | Return: -0.36, Sharpe: -28.41
+[macd_rsi] SL: 3, TP: 0.08 | Return: -0.36, Sharpe: -28.41
+[macd_rsi] SL: 3, TP: 0.1 | Return: -0.36, Sharpe: -28.41
+[rsi_reversal] SL: 0.8, TP: 0.025 | Return: -0.27, Sharpe: -4.03
+[rsi_reversal] SL: 0.8, TP: 0.03 | Return: -0.32, Sharpe: -4.58
+[rsi_reversal] SL: 0.8, TP: 0.04 | Return: -0.31, Sharpe: -3.83
+[rsi_reversal] SL: 0.8, TP: 0.05 | Return: -0.25, Sharpe: -2.66
+[rsi_reversal] SL: 0.8, TP: 0.08 | Return: -0.34, Sharpe: -3.51
+[rsi_reversal] SL: 0.8, TP: 0.1 | Return: -0.39, Sharpe: -4.51
+[rsi_reversal] SL: 1, TP: 0.025 | Return: -0.27, Sharpe: -4.41
+[rsi_reversal] SL: 1, TP: 0.03 | Return: -0.31, Sharpe: -4.80
+[rsi_reversal] SL: 1, TP: 0.04 | Return: -0.24, Sharpe: -3.18
+[rsi_reversal] SL: 1, TP: 0.05 | Return: -0.17, Sharpe: -1.94
+[rsi_reversal] SL: 1, TP: 0.08 | Return: -0.32, Sharpe: -3.65
+[rsi_reversal] SL: 1, TP: 0.1 | Return: -0.36, Sharpe: -4.47
+[rsi_reversal] SL: 1.2, TP: 0.025 | Return: -0.26, Sharpe: -4.52
+[rsi_reversal] SL: 1.2, TP: 0.03 | Return: -0.29, Sharpe: -4.80
+[rsi_reversal] SL: 1.2, TP: 0.04 | Return: -0.22, Sharpe: -3.11
+[rsi_reversal] SL: 1.2, TP: 0.05 | Return: -0.15, Sharpe: -1.82
+[rsi_reversal] SL: 1.2, TP: 0.08 | Return: -0.31, Sharpe: -3.72
+[rsi_reversal] SL: 1.2, TP: 0.1 | Return: -0.36, Sharpe: -5.01
+[rsi_reversal] SL: 1.5, TP: 0.025 | Return: -0.27, Sharpe: -5.16
+DEBUG:yfinance:Entering download()
+/home/isaac_bluestein1890/trading-bot/core/data.py:11: FutureWarning: YF.download() has changed argument auto_adjust default to True
+  raw_data = yf.download(
+DEBUG:yfinance:Disabling multithreading because DEBUG logging enabled
+DEBUG:yfinance: Entering history()
+DEBUG:peewee:('SELECT "t1"."key", "t1"."value" FROM "_tz_kv" AS "t1" WHERE ("t1"."key" = ?) LIMIT ? OFFSET ?', ['TSLA', 1, 0])
+DEBUG:yfinance:  Entering history()
+DEBUG:yfinance:TSLA: Yahoo GET parameters: {'range': '252d', 'interval': '1d', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+DEBUG:yfinance:   Entering get()
+DEBUG:yfinance:    Entering _make_request()
+DEBUG:yfinance:url=https://query2.finance.yahoo.com/v8/finance/chart/TSLA
+DEBUG:yfinance:params={'range': '252d', 'interval': '1d', 'includePrePost': False, 'events': 'div,splits,capitalGains'}
+DEBUG:yfinance:     Entering _get_cookie_and_crumb()
+DEBUG:yfinance:cookie_mode = 'basic'
+DEBUG:yfinance:      Entering _get_cookie_and_crumb_basic()
+DEBUG:yfinance:       Entering _get_cookie_basic()
+DEBUG:yfinance:reusing cookie
+DEBUG:yfinance:       Exiting _get_cookie_basic()
+DEBUG:yfinance:       Entering _get_crumb_basic()
+DEBUG:yfinance:reusing crumb
+DEBUG:yfinance:       Exiting _get_crumb_basic()
+DEBUG:yfinance:      Exiting _get_cookie_and_crumb_basic()
+DEBUG:yfinance:     Exiting _get_cookie_and_crumb()
+DEBUG:yfinance:response code=200
+DEBUG:yfinance:    Exiting _make_request()
+DEBUG:yfinance:   Exiting get()
+DEBUG:yfinance:TSLA: yfinance received OHLC data: 2024-07-18 13:30:00 -> 2025-07-21 13:30:38
+DEBUG:yfinance:TSLA: OHLC after cleaning: 2024-07-18 09:30:00-04:00 -> 2025-07-21 09:30:38-04:00
+DEBUG:yfinance:TSLA: OHLC after combining events: 2024-07-18 00:00:00-04:00 -> 2025-07-21 00:00:00-04:00
+DEBUG:yfinance:TSLA: yfinance returning OHLC: 2024-07-18 00:00:00-04:00 -> 2025-07-21 00:00:00-04:00
+DEBUG:yfinance:  Exiting history()
+DEBUG:yfinance: Exiting history()
+DEBUG:yfinance:Exiting download()
+DEBUG:core.data:📊 Raw columns for TSLA:
+MultiIndex([('TSLA',   'Open'),
+            ('TSLA',   'High'),
+            ('TSLA',    'Low'),
+            ('TSLA',  'Close'),
+            ('TSLA', 'Volume')],
+           names=['Ticker', 'Price'])
+DEBUG:core.data:✅ Flattened MultiIndex columns for TSLA: ['Open', 'High', 'Low', 'Close', 'Volume']
+DEBUG:core.data:✅ Cleaned DataFrame head for TSLA:
+        date        open        high         low       close     volume
+0 2024-07-18  251.089996  257.140015  247.199997  249.229996  110869000
+1 2024-07-19  247.789993  249.440002  236.830002  239.199997   87403900
+2 2024-07-22  244.210007  253.210007  243.750000  251.509995  101225400
+3 2024-07-23  253.600006  255.759995  245.630005  246.380005  111928200
+4 2024-07-24  225.419998  225.990005  214.710007  215.990005  167942900
+/home/isaac_bluestein1890/trading-bot/core/optimize.py:27: FutureWarning: Series.fillna with 'method' is deprecated and will raise in a future version. Use obj.ffill() or obj.bfill() instead.
+  df['ATR'] = tr.rolling(atr_period).mean().fillna(method='bfill')
+[rsi_reversal] SL: 1.5, TP: 0.03 | Return: -0.30, Sharpe: -5.40
+[rsi_reversal] SL: 1.5, TP: 0.04 | Return: -0.24, Sharpe: -3.67
+[rsi_reversal] SL: 1.5, TP: 0.05 | Return: -0.17, Sharpe: -2.33
+[rsi_reversal] SL: 1.5, TP: 0.08 | Return: -0.34, Sharpe: -4.72
+[rsi_reversal] SL: 1.5, TP: 0.1 | Return: -0.39, Sharpe: -5.96
+[rsi_reversal] SL: 2, TP: 0.025 | Return: -0.22, Sharpe: -4.67
+[rsi_reversal] SL: 2, TP: 0.03 | Return: -0.22, Sharpe: -4.33
+[rsi_reversal] SL: 2, TP: 0.04 | Return: -0.15, Sharpe: -2.65
+[rsi_reversal] SL: 2, TP: 0.05 | Return: -0.09, Sharpe: -1.32
+[rsi_reversal] SL: 2, TP: 0.08 | Return: -0.27, Sharpe: -4.26
+[rsi_reversal] SL: 2, TP: 0.1 | Return: -0.30, Sharpe: -5.22
+[rsi_reversal] SL: 3, TP: 0.025 | Return: -0.24, Sharpe: -6.41
+[rsi_reversal] SL: 3, TP: 0.03 | Return: -0.25, Sharpe: -6.25
+[rsi_reversal] SL: 3, TP: 0.04 | Return: -0.21, Sharpe: -4.72
+[rsi_reversal] SL: 3, TP: 0.05 | Return: -0.17, Sharpe: -3.46
+[rsi_reversal] SL: 3, TP: 0.08 | Return: -0.29, Sharpe: -6.21
+[rsi_reversal] SL: 3, TP: 0.1 | Return: -0.31, Sharpe: -7.16
+[volume_spike] SL: 0.8, TP: 0.025 | Return: 0.00, Sharpe: 0.72
+[volume_spike] SL: 0.8, TP: 0.03 | Return: 0.01, Sharpe: 2.15
+[volume_spike] SL: 0.8, TP: 0.04 | Return: 0.02, Sharpe: 4.34
+[volume_spike] SL: 0.8, TP: 0.05 | Return: 0.04, Sharpe: 5.92
+[volume_spike] SL: 0.8, TP: 0.08 | Return: 0.05, Sharpe: 6.84
+[volume_spike] SL: 0.8, TP: 0.1 | Return: 0.05, Sharpe: 6.99
+[volume_spike] SL: 1, TP: 0.025 | Return: -0.00, Sharpe: -1.05
+[volume_spike] SL: 1, TP: 0.03 | Return: 0.00, Sharpe: 0.40
+[volume_spike] SL: 1, TP: 0.04 | Return: 0.01, Sharpe: 2.65
+[volume_spike] SL: 1, TP: 0.05 | Return: 0.02, Sharpe: 4.34
+[volume_spike] SL: 1, TP: 0.08 | Return: 0.03, Sharpe: 5.45
+[volume_spike] SL: 1, TP: 0.1 | Return: 0.04, Sharpe: 5.63
+[volume_spike] SL: 1.2, TP: 0.025 | Return: -0.01, Sharpe: -2.48
+[volume_spike] SL: 1.2, TP: 0.03 | Return: -0.00, Sharpe: -1.05
+[volume_spike] SL: 1.2, TP: 0.04 | Return: 0.01, Sharpe: 1.23
+[volume_spike] SL: 1.2, TP: 0.05 | Return: 0.01, Sharpe: 2.97
+[volume_spike] SL: 1.2, TP: 0.08 | Return: 0.02, Sharpe: 4.21
+[volume_spike] SL: 1.2, TP: 0.1 | Return: 0.02, Sharpe: 4.42
+[volume_spike] SL: 1.5, TP: 0.025 | Return: -0.01, Sharpe: -4.17
+[volume_spike] SL: 1.5, TP: 0.03 | Return: -0.01, Sharpe: -2.79
+[volume_spike] SL: 1.5, TP: 0.04 | Return: -0.00, Sharpe: -0.54
+[volume_spike] SL: 1.5, TP: 0.05 | Return: 0.01, Sharpe: 1.23
+[volume_spike] SL: 1.5, TP: 0.08 | Return: 0.01, Sharpe: 2.60
+[volume_spike] SL: 1.5, TP: 0.1 | Return: 0.01, Sharpe: 2.83
+[volume_spike] SL: 2, TP: 0.025 | Return: -0.02, Sharpe: -6.20
+[volume_spike] SL: 2, TP: 0.03 | Return: -0.01, Sharpe: -4.94
+[volume_spike] SL: 2, TP: 0.04 | Return: -0.01, Sharpe: -2.79
+[volume_spike] SL: 2, TP: 0.05 | Return: -0.00, Sharpe: -1.05
+[volume_spike] SL: 2, TP: 0.08 | Return: 0.00, Sharpe: 0.41
+[volume_spike] SL: 2, TP: 0.1 | Return: 0.00, Sharpe: 0.66
+[volume_spike] SL: 3, TP: 0.025 | Return: 0.00, Sharpe: 0.98
+[volume_spike] SL: 3, TP: 0.03 | Return: 0.00, Sharpe: 2.37
+[volume_spike] SL: 3, TP: 0.04 | Return: 0.01, Sharpe: 4.75
+[volume_spike] SL: 3, TP: 0.05 | Return: 0.01, Sharpe: 6.71
+[volume_spike] SL: 3, TP: 0.08 | Return: 0.02, Sharpe: 9.00
+[volume_spike] SL: 3, TP: 0.1 | Return: 0.03, Sharpe: 9.82
+[squeeze_breakout] SL: 0.8, TP: 0.025 | Return: -0.08, Sharpe: -4.35
+[squeeze_breakout] SL: 0.8, TP: 0.03 | Return: -0.06, Sharpe: -2.84
+[squeeze_breakout] SL: 0.8, TP: 0.04 | Return: -0.07, Sharpe: -3.12
+[squeeze_breakout] SL: 0.8, TP: 0.05 | Return: -0.10, Sharpe: -4.86
+[squeeze_breakout] SL: 0.8, TP: 0.08 | Return: -0.15, Sharpe: -7.57
+[squeeze_breakout] SL: 0.8, TP: 0.1 | Return: -0.14, Sharpe: -7.23
+[squeeze_breakout] SL: 1, TP: 0.025 | Return: -0.10, Sharpe: -6.26
+[squeeze_breakout] SL: 1, TP: 0.03 | Return: -0.08, Sharpe: -4.69
+[squeeze_breakout] SL: 1, TP: 0.04 | Return: -0.09, Sharpe: -4.99
+[squeeze_breakout] SL: 1, TP: 0.05 | Return: -0.12, Sharpe: -6.87
+[squeeze_breakout] SL: 1, TP: 0.08 | Return: -0.16, Sharpe: -9.84
+[squeeze_breakout] SL: 1, TP: 0.1 | Return: -0.16, Sharpe: -9.46
+[squeeze_breakout] SL: 1.2, TP: 0.025 | Return: -0.05, Sharpe: -3.61
+[squeeze_breakout] SL: 1.2, TP: 0.03 | Return: -0.04, Sharpe: -2.15
+[squeeze_breakout] SL: 1.2, TP: 0.04 | Return: -0.04, Sharpe: -2.04
+[squeeze_breakout] SL: 1.2, TP: 0.05 | Return: -0.06, Sharpe: -2.84
+[squeeze_breakout] SL: 1.2, TP: 0.08 | Return: -0.07, Sharpe: -3.12
+[squeeze_breakout] SL: 1.2, TP: 0.1 | Return: -0.07, Sharpe: -3.01
+[squeeze_breakout] SL: 1.5, TP: 0.025 | Return: -0.02, Sharpe: -1.15
+[squeeze_breakout] SL: 1.5, TP: 0.03 | Return: 0.00, Sharpe: 0.28
+[squeeze_breakout] SL: 1.5, TP: 0.04 | Return: 0.01, Sharpe: 0.58
+[squeeze_breakout] SL: 1.5, TP: 0.05 | Return: 0.00, Sharpe: 0.22
+[squeeze_breakout] SL: 1.5, TP: 0.08 | Return: -0.02, Sharpe: -0.97
+[squeeze_breakout] SL: 1.5, TP: 0.1 | Return: -0.07, Sharpe: -3.85
+[squeeze_breakout] SL: 2, TP: 0.025 | Return: 0.00, Sharpe: 0.34
+[squeeze_breakout] SL: 2, TP: 0.03 | Return: -0.00, Sharpe: -0.29
+[squeeze_breakout] SL: 2, TP: 0.04 | Return: -0.00, Sharpe: -0.02
+[squeeze_breakout] SL: 2, TP: 0.05 | Return: -0.01, Sharpe: -0.36
+[squeeze_breakout] SL: 2, TP: 0.08 | Return: -0.03, Sharpe: -1.45
+[squeeze_breakout] SL: 2, TP: 0.1 | Return: -0.07, Sharpe: -4.16
+[squeeze_breakout] SL: 3, TP: 0.025 | Return: -0.02, Sharpe: -2.23
+[squeeze_breakout] SL: 3, TP: 0.03 | Return: -0.03, Sharpe: -2.96
+[squeeze_breakout] SL: 3, TP: 0.04 | Return: -0.03, Sharpe: -2.26
+[squeeze_breakout] SL: 3, TP: 0.05 | Return: -0.03, Sharpe: -2.33
+[squeeze_breakout] SL: 3, TP: 0.08 | Return: -0.05, Sharpe: -3.51
+[squeeze_breakout] SL: 3, TP: 0.1 | Return: -0.08, Sharpe: -6.19
+[RESULT] MSFT best: volume_spike | SL: 3, TP: 0.1, Sharpe: 9.82
+
+[INFO] Processing TSLA
+[ema] SL: 0.8, TP: 0.025 | Return: -0.03, Sharpe: -5.79
+[ema] SL: 0.8, TP: 0.03 | Return: -0.03, Sharpe: -4.51
+[ema] SL: 0.8, TP: 0.04 | Return: -0.05, Sharpe: -7.36
+[ema] SL: 0.8, TP: 0.05 | Return: -0.04, Sharpe: -5.60
+[ema] SL: 0.8, TP: 0.08 | Return: -0.02, Sharpe: -1.95
+[ema] SL: 0.8, TP: 0.1 | Return: -0.00, Sharpe: -0.36
+[ema] SL: 1, TP: 0.025 | Return: -0.04, Sharpe: -7.26
+[ema] SL: 1, TP: 0.03 | Return: -0.03, Sharpe: -6.07
+[ema] SL: 1, TP: 0.04 | Return: -0.05, Sharpe: -9.08
+[ema] SL: 1, TP: 0.05 | Return: -0.05, Sharpe: -7.36
+[ema] SL: 1, TP: 0.08 | Return: -0.03, Sharpe: -3.65
+[ema] SL: 1, TP: 0.1 | Return: -0.02, Sharpe: -1.95
+[ema] SL: 1.2, TP: 0.025 | Return: 0.02, Sharpe: 5.44
+[ema] SL: 1.2, TP: 0.03 | Return: 0.03, Sharpe: 6.97
+[ema] SL: 1.2, TP: 0.04 | Return: -0.01, Sharpe: -1.89
+[ema] SL: 1.2, TP: 0.05 | Return: -0.00, Sharpe: -0.30
+[ema] SL: 1.2, TP: 0.08 | Return: 0.02, Sharpe: 3.18
+[ema] SL: 1.2, TP: 0.1 | Return: 0.04, Sharpe: 4.79
+[ema] SL: 1.5, TP: 0.025 | Return: 0.01, Sharpe: 3.70
+[ema] SL: 1.5, TP: 0.03 | Return: 0.02, Sharpe: 5.11
+[ema] SL: 1.5, TP: 0.04 | Return: -0.02, Sharpe: -3.38
+[ema] SL: 1.5, TP: 0.05 | Return: -0.01, Sharpe: -1.89
+[ema] SL: 1.5, TP: 0.08 | Return: 0.01, Sharpe: 1.52
+[ema] SL: 1.5, TP: 0.1 | Return: 0.02, Sharpe: 3.18
+[ema] SL: 2, TP: 0.025 | Return: 0.01, Sharpe: 1.72
+[ema] SL: 2, TP: 0.03 | Return: 0.01, Sharpe: 2.94
+[ema] SL: 2, TP: 0.04 | Return: -0.02, Sharpe: -5.11
+[ema] SL: 2, TP: 0.05 | Return: -0.02, Sharpe: -3.79
+[ema] SL: 2, TP: 0.08 | Return: -0.00, Sharpe: -0.60
+[ema] SL: 2, TP: 0.1 | Return: 0.01, Sharpe: 1.04
+[ema] SL: 3, TP: 0.025 | Return: 0.02, Sharpe: 38.41
+[ema] SL: 3, TP: 0.03 | Return: 0.02, Sharpe: 38.41
+[ema] SL: 3, TP: 0.04 | Return: -0.01, Sharpe: -2.07
+[ema] SL: 3, TP: 0.05 | Return: -0.00, Sharpe: -0.74
+[ema] SL: 3, TP: 0.08 | Return: 0.01, Sharpe: 2.51
+[ema] SL: 3, TP: 0.1 | Return: 0.02, Sharpe: 4.21
+[macd_rsi] SL: 0.8, TP: 0.025 | Return: 0.00, Sharpe: 0.16
+[macd_rsi] SL: 0.8, TP: 0.03 | Return: 0.01, Sharpe: 1.56
+[macd_rsi] SL: 0.8, TP: 0.04 | Return: 0.02, Sharpe: 3.89
+[macd_rsi] SL: 0.8, TP: 0.05 | Return: 0.03, Sharpe: 5.75
+[macd_rsi] SL: 0.8, TP: 0.08 | Return: 0.07, Sharpe: 9.56
+[macd_rsi] SL: 0.8, TP: 0.1 | Return: 0.09, Sharpe: 11.24
+[macd_rsi] SL: 1, TP: 0.025 | Return: -0.01, Sharpe: -1.46
+[macd_rsi] SL: 1, TP: 0.03 | Return: -0.00, Sharpe: -0.15
+[macd_rsi] SL: 1, TP: 0.04 | Return: 0.01, Sharpe: 2.08
+[macd_rsi] SL: 1, TP: 0.05 | Return: 0.02, Sharpe: 3.89
+[macd_rsi] SL: 1, TP: 0.08 | Return: 0.05, Sharpe: 7.78
+[macd_rsi] SL: 1, TP: 0.1 | Return: 0.07, Sharpe: 9.56
+[macd_rsi] SL: 1.2, TP: 0.025 | Return: -0.01, Sharpe: -2.67
+[macd_rsi] SL: 1.2, TP: 0.03 | Return: -0.01, Sharpe: -1.46
+[macd_rsi] SL: 1.2, TP: 0.04 | Return: 0.00, Sharpe: 0.65
+[macd_rsi] SL: 1.2, TP: 0.05 | Return: 0.01, Sharpe: 2.40
+[macd_rsi] SL: 1.2, TP: 0.08 | Return: 0.04, Sharpe: 6.28
+[macd_rsi] SL: 1.2, TP: 0.1 | Return: 0.05, Sharpe: 8.11
+[macd_rsi] SL: 1.5, TP: 0.025 | Return: 0.01, Sharpe: 2.08
+[macd_rsi] SL: 1.5, TP: 0.03 | Return: 0.01, Sharpe: 3.46
+[macd_rsi] SL: 1.5, TP: 0.04 | Return: 0.02, Sharpe: 5.89
+[macd_rsi] SL: 1.5, TP: 0.05 | Return: 0.03, Sharpe: 7.96
+[macd_rsi] SL: 1.5, TP: 0.08 | Return: 0.05, Sharpe: 12.71
+[macd_rsi] SL: 1.5, TP: 0.1 | Return: 0.07, Sharpe: 15.02
+[macd_rsi] SL: 2, TP: 0.025 | Return: 0.00, Sharpe: 0.18
+[macd_rsi] SL: 2, TP: 0.03 | Return: 0.00, Sharpe: 1.35
+[macd_rsi] SL: 2, TP: 0.04 | Return: 0.01, Sharpe: 3.46
+[macd_rsi] SL: 2, TP: 0.05 | Return: 0.02, Sharpe: 5.31
+[macd_rsi] SL: 2, TP: 0.08 | Return: 0.03, Sharpe: 9.76
+[macd_rsi] SL: 2, TP: 0.1 | Return: 0.05, Sharpe: 12.04
+[macd_rsi] SL: 3, TP: 0.025 | Return: -0.00, Sharpe: -1.95
+[macd_rsi] SL: 3, TP: 0.03 | Return: -0.00, Sharpe: -1.07
+[macd_rsi] SL: 3, TP: 0.04 | Return: 0.00, Sharpe: 0.58
+[macd_rsi] SL: 3, TP: 0.05 | Return: 0.01, Sharpe: 2.08
+[macd_rsi] SL: 3, TP: 0.08 | Return: 0.02, Sharpe: 5.89
+[macd_rsi] SL: 3, TP: 0.1 | Return: 0.03, Sharpe: 7.96
+[rsi_reversal] SL: 0.8, TP: 0.025 | Return: -0.18, Sharpe: -3.86
+[rsi_reversal] SL: 0.8, TP: 0.03 | Return: -0.15, Sharpe: -3.06
+[rsi_reversal] SL: 0.8, TP: 0.04 | Return: -0.11, Sharpe: -1.95
+[rsi_reversal] SL: 0.8, TP: 0.05 | Return: -0.11, Sharpe: -1.68
+[rsi_reversal] SL: 0.8, TP: 0.08 | Return: -0.06, Sharpe: -0.70
+[rsi_reversal] SL: 0.8, TP: 0.1 | Return: 0.03, Sharpe: 0.35
+[rsi_reversal] SL: 1, TP: 0.025 | Return: -0.12, Sharpe: -2.94
+[rsi_reversal] SL: 1, TP: 0.03 | Return: -0.10, Sharpe: -2.18
+[rsi_reversal] SL: 1, TP: 0.04 | Return: -0.06, Sharpe: -1.11
+[rsi_reversal] SL: 1, TP: 0.05 | Return: -0.08, Sharpe: -1.40
+[rsi_reversal] SL: 1, TP: 0.08 | Return: -0.06, Sharpe: -0.80
+[rsi_reversal] SL: 1, TP: 0.1 | Return: 0.03, Sharpe: 0.34
+[rsi_reversal] SL: 1.2, TP: 0.025 | Return: -0.10, Sharpe: -2.66
+[rsi_reversal] SL: 1.2, TP: 0.03 | Return: -0.08, Sharpe: -1.96
+[rsi_reversal] SL: 1.2, TP: 0.04 | Return: -0.07, Sharpe: -1.45
+[rsi_reversal] SL: 1.2, TP: 0.05 | Return: -0.06, Sharpe: -1.23
+[rsi_reversal] SL: 1.2, TP: 0.08 | Return: 0.04, Sharpe: 0.53
+[rsi_reversal] SL: 1.2, TP: 0.1 | Return: 0.13, Sharpe: 1.69
+[rsi_reversal] SL: 1.5, TP: 0.025 | Return: -0.13, Sharpe: -3.53
+[rsi_reversal] SL: 1.5, TP: 0.03 | Return: -0.11, Sharpe: -2.91
+[rsi_reversal] SL: 1.5, TP: 0.04 | Return: -0.11, Sharpe: -2.51
+[rsi_reversal] SL: 1.5, TP: 0.05 | Return: -0.08, Sharpe: -1.82
+[rsi_reversal] SL: 1.5, TP: 0.08 | Return: -0.00, Sharpe: -0.08
+[rsi_reversal] SL: 1.5, TP: 0.1 | Return: 0.08, Sharpe: 1.14
+[rsi_reversal] SL: 2, TP: 0.025 | Return: -0.12, Sharpe: -3.60
+[rsi_reversal] SL: 2, TP: 0.03 | Return: -0.10, Sharpe: -3.10
+[rsi_reversal] SL: 2, TP: 0.04 | Return: -0.06, Sharpe: -1.75
+[rsi_reversal] SL: 2, TP: 0.05 | Return: -0.07, Sharpe: -1.72
+[rsi_reversal] SL: 2, TP: 0.08 | Return: -0.00, Sharpe: -0.09
+[rsi_reversal] SL: 2, TP: 0.1 | Return: 0.07, Sharpe: 1.15
+[rsi_reversal] SL: 3, TP: 0.025 | Return: -0.06, Sharpe: -2.43
+[rsi_reversal] SL: 3, TP: 0.03 | Return: -0.06, Sharpe: -2.12
+[rsi_reversal] SL: 3, TP: 0.04 | Return: -0.05, Sharpe: -1.63
+[rsi_reversal] SL: 3, TP: 0.05 | Return: -0.06, Sharpe: -1.88
+[rsi_reversal] SL: 3, TP: 0.08 | Return: -0.03, Sharpe: -0.65
+[rsi_reversal] SL: 3, TP: 0.1 | Return: 0.02, Sharpe: 0.53
+[volume_spike] SL: 0.8, TP: 0.025 | Return: -0.01, Sharpe: -2.92
+[volume_spike] SL: 0.8, TP: 0.03 | Return: -0.01, Sharpe: -1.51
+[volume_spike] SL: 0.8, TP: 0.04 | Return: 0.00, Sharpe: 0.77
+[volume_spike] SL: 0.8, TP: 0.05 | Return: 0.02, Sharpe: 2.51
+[volume_spike] SL: 0.8, TP: 0.08 | Return: 0.00, Sharpe: 0.26
+[volume_spike] SL: 0.8, TP: 0.1 | Return: 0.02, Sharpe: 1.84
+[volume_spike] SL: 1, TP: 0.025 | Return: -0.02, Sharpe: -4.59
+[volume_spike] SL: 1, TP: 0.03 | Return: -0.02, Sharpe: -3.24
+[volume_spike] SL: 1, TP: 0.04 | Return: -0.01, Sharpe: -1.00
+[volume_spike] SL: 1, TP: 0.05 | Return: 0.00, Sharpe: 0.77
+[volume_spike] SL: 1, TP: 0.08 | Return: -0.01, Sharpe: -1.45
+[volume_spike] SL: 1, TP: 0.1 | Return: 0.00, Sharpe: 0.26
+[volume_spike] SL: 1.2, TP: 0.025 | Return: -0.02, Sharpe: -5.88
+[volume_spike] SL: 1.2, TP: 0.03 | Return: -0.02, Sharpe: -4.59
+[volume_spike] SL: 1.2, TP: 0.04 | Return: -0.01, Sharpe: -2.43
+[volume_spike] SL: 1.2, TP: 0.05 | Return: -0.00, Sharpe: -0.68
+[volume_spike] SL: 1.2, TP: 0.08 | Return: -0.02, Sharpe: -2.91
+[volume_spike] SL: 1.2, TP: 0.1 | Return: -0.01, Sharpe: -1.12
+[volume_spike] SL: 1.5, TP: 0.025 | Return: -0.03, Sharpe: -7.34
+[volume_spike] SL: 1.5, TP: 0.03 | Return: -0.03, Sharpe: -6.16
+[volume_spike] SL: 1.5, TP: 0.04 | Return: -0.02, Sharpe: -4.12
+[volume_spike] SL: 1.5, TP: 0.05 | Return: -0.01, Sharpe: -2.43
+[volume_spike] SL: 1.5, TP: 0.08 | Return: -0.03, Sharpe: -4.77
+[volume_spike] SL: 1.5, TP: 0.1 | Return: -0.02, Sharpe: -2.91
+[volume_spike] SL: 2, TP: 0.025 | Return: -0.03, Sharpe: -9.01
+[volume_spike] SL: 2, TP: 0.03 | Return: -0.03, Sharpe: -7.98
+[volume_spike] SL: 2, TP: 0.04 | Return: -0.03, Sharpe: -6.16
+[volume_spike] SL: 2, TP: 0.05 | Return: -0.02, Sharpe: -4.59
+[volume_spike] SL: 2, TP: 0.08 | Return: -0.04, Sharpe: -7.19
+[volume_spike] SL: 2, TP: 0.1 | Return: -0.03, Sharpe: -5.31
+[volume_spike] SL: 3, TP: 0.025 | Return: -0.02, Sharpe: -6.16
+[volume_spike] SL: 3, TP: 0.03 | Return: -0.02, Sharpe: -5.32
+[volume_spike] SL: 3, TP: 0.04 | Return: -0.01, Sharpe: -3.79
+[volume_spike] SL: 3, TP: 0.05 | Return: -0.01, Sharpe: -2.42
+[volume_spike] SL: 3, TP: 0.08 | Return: 0.00, Sharpe: 0.95
+[volume_spike] SL: 3, TP: 0.1 | Return: 0.01, Sharpe: 2.73
+[squeeze_breakout] SL: 0.8, TP: 0.025 | Return: 0.04, Sharpe: 2.86
+[squeeze_breakout] SL: 0.8, TP: 0.03 | Return: 0.03, Sharpe: 2.22
+[squeeze_breakout] SL: 0.8, TP: 0.04 | Return: 0.04, Sharpe: 2.36
+[squeeze_breakout] SL: 0.8, TP: 0.05 | Return: 0.07, Sharpe: 4.06
+[squeeze_breakout] SL: 0.8, TP: 0.08 | Return: 0.08, Sharpe: 3.42
+[squeeze_breakout] SL: 0.8, TP: 0.1 | Return: 0.08, Sharpe: 2.96
+[squeeze_breakout] SL: 1, TP: 0.025 | Return: 0.01, Sharpe: 1.15
+[squeeze_breakout] SL: 1, TP: 0.03 | Return: 0.01, Sharpe: 0.52
+[squeeze_breakout] SL: 1, TP: 0.04 | Return: 0.01, Sharpe: 0.65
+[squeeze_breakout] SL: 1, TP: 0.05 | Return: 0.04, Sharpe: 2.36
+[squeeze_breakout] SL: 1, TP: 0.08 | Return: 0.04, Sharpe: 1.83
+[squeeze_breakout] SL: 1, TP: 0.1 | Return: 0.03, Sharpe: 1.42
+[squeeze_breakout] SL: 1.2, TP: 0.025 | Return: 0.02, Sharpe: 1.81
+[squeeze_breakout] SL: 1.2, TP: 0.03 | Return: 0.01, Sharpe: 0.97
+[squeeze_breakout] SL: 1.2, TP: 0.04 | Return: 0.01, Sharpe: 0.97
+[squeeze_breakout] SL: 1.2, TP: 0.05 | Return: 0.04, Sharpe: 2.68
+[squeeze_breakout] SL: 1.2, TP: 0.08 | Return: 0.04, Sharpe: 2.09
+[squeeze_breakout] SL: 1.2, TP: 0.1 | Return: 0.03, Sharpe: 1.72
+[squeeze_breakout] SL: 1.5, TP: 0.025 | Return: 0.00, Sharpe: 0.24
+[squeeze_breakout] SL: 1.5, TP: 0.03 | Return: -0.01, Sharpe: -0.60
+[squeeze_breakout] SL: 1.5, TP: 0.04 | Return: -0.01, Sharpe: -0.67
+[squeeze_breakout] SL: 1.5, TP: 0.05 | Return: 0.01, Sharpe: 0.97
+[squeeze_breakout] SL: 1.5, TP: 0.08 | Return: 0.01, Sharpe: 0.39
+[squeeze_breakout] SL: 1.5, TP: 0.1 | Return: 0.00, Sharpe: 0.04
+[squeeze_breakout] SL: 2, TP: 0.025 | Return: 0.01, Sharpe: 0.77
+[squeeze_breakout] SL: 2, TP: 0.03 | Return: -0.00, Sharpe: -0.36
+[squeeze_breakout] SL: 2, TP: 0.04 | Return: -0.01, Sharpe: -0.63
+[squeeze_breakout] SL: 2, TP: 0.05 | Return: 0.01, Sharpe: 0.94
+[squeeze_breakout] SL: 2, TP: 0.08 | Return: 0.00, Sharpe: 0.25
+[squeeze_breakout] SL: 2, TP: 0.1 | Return: -0.00, Sharpe: -0.06
+[squeeze_breakout] SL: 3, TP: 0.025 | Return: -0.01, Sharpe: -1.32
+[squeeze_breakout] SL: 3, TP: 0.03 | Return: -0.02, Sharpe: -2.51
+[squeeze_breakout] SL: 3, TP: 0.04 | Return: -0.03, Sharpe: -2.98
+[squeeze_breakout] SL: 3, TP: 0.05 | Return: -0.02, Sharpe: -1.67
+[squeeze_breakout] SL: 3, TP: 0.08 | Return: -0.01, Sharpe: -0.53
+[squeeze_breakout] SL: 3, TP: 0.1 | Return: -0.01, Sharpe: -0.56
+[RESULT] TSLA best: ema | SL: 3, TP: 0.03, Sharpe: 38.41
+[SIGNAL] BUY for TSLA
+Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 92, in <module>
+    main()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 74, in main
+    execute_trade(
+TypeError: execute_trade() missing 2 required positional arguments: 'api' and 'account_balance'
+DEBUG:core.trader:AAPL expiries: ('2025-07-25', '2025-08-01', '2025-08-08', '2025-08-15', '2025-08-22', '2025-08-29', '2025-09-19', '2025-10-17', '2025-11-21', '2025-12-19', '2026-01-16', '2026-02-20', '2026-03-20', '2026-05-15', '2026-06-18', '2026-09-18', '2026-12-18', '2027-01-15', '2027-06-17', '2027-12-17')
+DEBUG:core.trader:Option chain (long_call) head:
+        contractSymbol             lastTradeDate  ...  contractSize  currency
+0  AAPL250725P00110000 2025-07-15 13:30:59+00:00  ...       REGULAR       USD
+1  AAPL250725P00120000 2025-07-07 14:14:02+00:00  ...       REGULAR       USD
+2  AAPL250725P00125000 2025-07-15 17:14:05+00:00  ...       REGULAR       USD
+3  AAPL250725P00130000 2025-07-18 13:30:15+00:00  ...       REGULAR       USD
+4  AAPL250725P00135000 2025-07-14 19:47:01+00:00  ...       REGULAR       USD
+
+[5 rows x 14 columns]
+
+DEBUG:core.trader:[DEBUG] No valid ask price for option AAPL250725P00212500
+DEBUG:core.trader:Option chain (long_call) head:
+        contractSymbol             lastTradeDate  ...  contractSize  currency
+0  AAPL250801P00110000 2025-07-18 17:15:00+00:00  ...       REGULAR       USD
+1  AAPL250801P00120000 2025-07-02 15:47:21+00:00  ...       REGULAR       USD
+2  AAPL250801P00125000 2025-07-21 18:18:19+00:00  ...       REGULAR       USD
+3  AAPL250801P00130000 2025-07-10 19:56:54+00:00  ...       REGULAR       USD
+4  AAPL250801P00135000 2025-07-21 16:15:51+00:00  ...       REGULAR       USD
+
+[5 rows x 14 columns]
+
+DEBUG:core.trader:[DEBUG] No valid ask price for option AAPL250801P00212500
+DEBUG:core.trader:Option chain (long_call) head:
+        contractSymbol             lastTradeDate  ...  contractSize  currency
+0  AAPL250808P00110000 2025-07-14 19:27:14+00:00  ...       REGULAR       USD
+1  AAPL250808P00120000 2025-07-14 16:59:50+00:00  ...       REGULAR       USD
+2  AAPL250808P00125000 2025-07-11 15:13:32+00:00  ...       REGULAR       USD
+3  AAPL250808P00130000 2025-07-14 13:52:21+00:00  ...       REGULAR       USD
+4  AAPL250808P00135000 2025-07-18 15:26:44+00:00  ...       REGULAR       USD
+
+[5 rows x 14 columns]
+
+DEBUG:core.trader:[DEBUG] No valid ask price for option AAPL250808P00215000
+DEBUG:core.trader:[DEBUG] No valid contracts found for AAPL in first 3 expiries (within 15% of spot).
+INFO:core.trader:Trade Log | AAPL | long_call |  | Strike  | buy_to_open | Contracts: 0 | Ask:  | Cost:  | Status: fail | Notes: No option found
+INFO:__main__:No trade for AAPL.
+DEBUG:core.trader:TSLA expiries: ('2025-07-25', '2025-08-01', '2025-08-08', '2025-08-15', '2025-08-22', '2025-08-29', '2025-09-19', '2025-10-17', '2025-11-21', '2025-12-19', '2026-01-16', '2026-02-20', '2026-03-20', '2026-05-15', '2026-06-18', '2026-07-17', '2026-09-18', '2026-12-18', '2027-01-15', '2027-06-17', '2027-12-17')
+DEBUG:core.trader:Option chain (long_put) head:
+        contractSymbol             lastTradeDate  ...  contractSize  currency
+0  TSLA250725P00050000 2025-07-21 15:04:16+00:00  ...       REGULAR       USD
+1  TSLA250725P00060000 2025-07-15 15:33:29+00:00  ...       REGULAR       USD
+2  TSLA250725P00070000 2025-07-11 19:56:48+00:00  ...       REGULAR       USD
+3  TSLA250725P00080000 2025-07-16 17:18:07+00:00  ...       REGULAR       USD
+4  TSLA250725P00090000 2025-07-16 19:27:00+00:00  ...       REGULAR       USD
+
+[5 rows x 14 columns]
+
+DEBUG:core.trader:[DEBUG] No valid ask price for option TSLA250725P00330000
+DEBUG:core.trader:Option chain (long_put) head:
+        contractSymbol             lastTradeDate  ...  contractSize  currency
+0  TSLA250801P00050000 2025-07-21 19:52:44+00:00  ...       REGULAR       USD
+1  TSLA250801P00060000 2025-07-21 15:04:16+00:00  ...       REGULAR       USD
+2  TSLA250801P00070000 2025-07-21 18:16:03+00:00  ...       REGULAR       USD
+3  TSLA250801P00080000 2025-07-09 14:06:48+00:00  ...       REGULAR       USD
+4  TSLA250801P00090000 2025-07-16 15:47:57+00:00  ...       REGULAR       USD
+
+[5 rows x 14 columns]
+
+DEBUG:core.trader:[DEBUG] No valid ask price for option TSLA250801P00330000
+DEBUG:core.trader:Option chain (long_put) head:
+        contractSymbol             lastTradeDate  ...  contractSize  currency
+0  TSLA250808P00050000 2025-07-17 15:52:34+00:00  ...       REGULAR       USD
+1  TSLA250808P00060000 2025-07-15 19:43:11+00:00  ...       REGULAR       USD
+2  TSLA250808P00070000 2025-07-21 15:44:10+00:00  ...       REGULAR       USD
+3  TSLA250808P00080000 2025-07-16 19:56:14+00:00  ...       REGULAR       USD
+4  TSLA250808P00090000 2025-07-14 15:18:41+00:00  ...       REGULAR       USD
+
+[5 rows x 14 columns]
+
+DEBUG:core.trader:[DEBUG] No valid ask price for option TSLA250808P00330000
+DEBUG:core.trader:[DEBUG] No valid contracts found for TSLA in first 3 expiries (within 15% of spot).
+INFO:core.trader:Trade Log | TSLA | long_put |  | Strike  | buy_to_open | Contracts: 0 | Ask:  | Cost:  | Status: fail | Notes: No option found
+INFO:__main__:No trade for TSLA.
+DEBUG:core.trader:NVDA expiries: ('2025-07-25', '2025-08-01', '2025-08-08', '2025-08-15', '2025-08-22', '2025-08-29', '2025-09-19', '2025-10-17', '2025-11-21', '2025-12-19', '2026-01-16', '2026-02-20', '2026-03-20', '2026-05-15', '2026-06-18', '2026-09-18', '2026-12-18', '2027-01-15', '2027-06-17', '2027-12-17')
+DEBUG:core.trader:Option chain (long_call) head:
+        contractSymbol             lastTradeDate  ...  contractSize  currency
+0  NVDA250725P00025000 2025-07-16 13:38:04+00:00  ...       REGULAR       USD
+1  NVDA250725P00030000 2025-06-24 14:41:51+00:00  ...       REGULAR       USD
+2  NVDA250725P00040000 2025-06-25 17:36:31+00:00  ...       REGULAR       USD
+3  NVDA250725P00045000 2025-06-30 14:48:47+00:00  ...       REGULAR       USD
+4  NVDA250725P00055000 2025-07-03 16:25:04+00:00  ...       REGULAR       USD
+
+[5 rows x 14 columns]
+
+DEBUG:core.trader:[DEBUG] No valid ask price for option NVDA250725P00170000
+DEBUG:core.trader:Option chain (long_call) head:
+        contractSymbol             lastTradeDate  ...  contractSize  currency
+0  NVDA250801P00010000 2025-07-15 14:37:36+00:00  ...       REGULAR       USD
+1  NVDA250801P00035000 2025-07-17 19:24:57+00:00  ...       REGULAR       USD
+2  NVDA250801P00045000 2025-07-01 19:54:40+00:00  ...       REGULAR       USD
+3  NVDA250801P00055000 2025-07-15 14:13:10+00:00  ...       REGULAR       USD
+4  NVDA250801P00060000 2025-07-16 18:57:58+00:00  ...       REGULAR       USD
+
+[5 rows x 14 columns]
+
+DEBUG:core.trader:[DEBUG] No valid ask price for option NVDA250801P00170000
+DEBUG:core.trader:Option chain (long_call) head:
+        contractSymbol             lastTradeDate  ...  contractSize  currency
+0  NVDA250808P00045000 2025-07-01 19:50:25+00:00  ...       REGULAR       USD
+1  NVDA250808P00060000 2025-07-10 18:05:49+00:00  ...       REGULAR       USD
+2  NVDA250808P00065000 2025-07-08 13:40:27+00:00  ...       REGULAR       USD
+3  NVDA250808P00070000 2025-07-18 17:16:04+00:00  ...       REGULAR       USD
+4  NVDA250808P00075000 2025-07-11 13:47:56+00:00  ...       REGULAR       USD
+
+[5 rows x 14 columns]
+
+DEBUG:core.trader:[DEBUG] No valid ask price for option NVDA250808P00170000
+DEBUG:core.trader:[DEBUG] No valid contracts found for NVDA in first 3 expiries (within 15% of spot).
+INFO:core.trader:Trade Log | NVDA | long_call |  | Strike  | buy_to_open | Contracts: 0 | Ask:  | Cost:  | Status: fail | Notes: No option found
+INFO:__main__:No trade for NVDA.
+=== MULTI-TICKER BOT START ===
+
+=== Trading AAPL ===
+
+=== Trading TSLA ===
+
+=== Trading NVDA ===
+INFO:__main__:🚀 Starting trading bot
+INFO:__main__:[INFO] Processing AAPL
+/home/isaac_bluestein1890/trading-bot/main.py:26: FutureWarning: YF.download() has changed argument auto_adjust default to True
+  df = yf.download(ticker, period=f"{lookback_days}d", interval="1d", progress=False)
+ERROR:__main__:Failed to fetch data for AAPL: 'tuple' object has no attribute 'lower'
+INFO:__main__:[INFO] Processing MSFT
+/home/isaac_bluestein1890/trading-bot/main.py:26: FutureWarning: YF.download() has changed argument auto_adjust default to True
+  df = yf.download(ticker, period=f"{lookback_days}d", interval="1d", progress=False)
+ERROR:__main__:Failed to fetch data for MSFT: 'tuple' object has no attribute 'lower'
+INFO:__main__:[INFO] Processing NVDA
+/home/isaac_bluestein1890/trading-bot/main.py:26: FutureWarning: YF.download() has changed argument auto_adjust default to True
+  df = yf.download(ticker, period=f"{lookback_days}d", interval="1d", progress=False)
+ERROR:__main__:Failed to fetch data for NVDA: 'tuple' object has no attribute 'lower'
+INFO:__main__:[INFO] Processing AMD
+/home/isaac_bluestein1890/trading-bot/main.py:26: FutureWarning: YF.download() has changed argument auto_adjust default to True
+  df = yf.download(ticker, period=f"{lookback_days}d", interval="1d", progress=False)
+ERROR:__main__:Failed to fetch data for AMD: 'tuple' object has no attribute 'lower'
+INFO:__main__:[INFO] Processing TSLA
+/home/isaac_bluestein1890/trading-bot/main.py:26: FutureWarning: YF.download() has changed argument auto_adjust default to True
+  df = yf.download(ticker, period=f"{lookback_days}d", interval="1d", progress=False)
+ERROR:__main__:Failed to fetch data for TSLA: 'tuple' object has no attribute 'lower'
+INFO:__main__:[INFO] Processing AMZN
+/home/isaac_bluestein1890/trading-bot/main.py:26: FutureWarning: YF.download() has changed argument auto_adjust default to True
+  df = yf.download(ticker, period=f"{lookback_days}d", interval="1d", progress=False)
+ERROR:__main__:Failed to fetch data for AMZN: 'tuple' object has no attribute 'lower'
+INFO:__main__:[INFO] Processing META
+/home/isaac_bluestein1890/trading-bot/main.py:26: FutureWarning: YF.download() has changed argument auto_adjust default to True
+  df = yf.download(ticker, period=f"{lookback_days}d", interval="1d", progress=False)
+ERROR:__main__:Failed to fetch data for META: 'tuple' object has no attribute 'lower'
+INFO:__main__:[INFO] Processing GOOGL
+/home/isaac_bluestein1890/trading-bot/main.py:26: FutureWarning: YF.download() has changed argument auto_adjust default to True
+  df = yf.download(ticker, period=f"{lookback_days}d", interval="1d", progress=False)
+ERROR:__main__:Failed to fetch data for GOOGL: 'tuple' object has no attribute 'lower'
+INFO:__main__:[INFO] Processing NFLX
+/home/isaac_bluestein1890/trading-bot/main.py:26: FutureWarning: YF.download() has changed argument auto_adjust default to True
+  df = yf.download(ticker, period=f"{lookback_days}d", interval="1d", progress=False)
+ERROR:__main__:Failed to fetch data for NFLX: 'tuple' object has no attribute 'lower'
+INFO:__main__:[INFO] Processing BABA
+/home/isaac_bluestein1890/trading-bot/main.py:26: FutureWarning: YF.download() has changed argument auto_adjust default to True
+  df = yf.download(ticker, period=f"{lookback_days}d", interval="1d", progress=False)
+ERROR:__main__:Failed to fetch data for BABA: 'tuple' object has no attribute 'lower'
+INFO:__main__:[INFO] Processing INTC
+/home/isaac_bluestein1890/trading-bot/main.py:26: FutureWarning: YF.download() has changed argument auto_adjust default to True
+  df = yf.download(ticker, period=f"{lookback_days}d", interval="1d", progress=False)
+ERROR:__main__:Failed to fetch data for INTC: 'tuple' object has no attribute 'lower'
+INFO:__main__:[INFO] Processing CRM
+/home/isaac_bluestein1890/trading-bot/main.py:26: FutureWarning: YF.download() has changed argument auto_adjust default to True
+  df = yf.download(ticker, period=f"{lookback_days}d", interval="1d", progress=False)
+ERROR:__main__:Failed to fetch data for CRM: 'tuple' object has no attribute 'lower'
+INFO:__main__:[INFO] Processing SHOP
+/home/isaac_bluestein1890/trading-bot/main.py:26: FutureWarning: YF.download() has changed argument auto_adjust default to True
+  df = yf.download(ticker, period=f"{lookback_days}d", interval="1d", progress=False)
+ERROR:__main__:Failed to fetch data for SHOP: 'tuple' object has no attribute 'lower'
+INFO:__main__:[INFO] Processing SQ
+/home/isaac_bluestein1890/trading-bot/main.py:26: FutureWarning: YF.download() has changed argument auto_adjust default to True
+  df = yf.download(ticker, period=f"{lookback_days}d", interval="1d", progress=False)
+ERROR:yfinance:
+1 Failed download:
+ERROR:yfinance:['SQ']: YFPricesMissingError('possibly delisted; no price data found  (period=90d) (Yahoo error = "No data found, symbol may be delisted")')
+ERROR:__main__:Failed to fetch data for SQ: 'tuple' object has no attribute 'lower'
+INFO:__main__:[INFO] Processing UBER
+/home/isaac_bluestein1890/trading-bot/main.py:26: FutureWarning: YF.download() has changed argument auto_adjust default to True
+  df = yf.download(ticker, period=f"{lookback_days}d", interval="1d", progress=False)
+ERROR:__main__:Failed to fetch data for UBER: 'tuple' object has no attribute 'lower'
+INFO:__main__:[INFO] Processing PLTR
+/home/isaac_bluestein1890/trading-bot/main.py:26: FutureWarning: YF.download() has changed argument auto_adjust default to True
+  df = yf.download(ticker, period=f"{lookback_days}d", interval="1d", progress=False)
+ERROR:__main__:Failed to fetch data for PLTR: 'tuple' object has no attribute 'lower'
+INFO:__main__:[INFO] Processing COIN
+/home/isaac_bluestein1890/trading-bot/main.py:26: FutureWarning: YF.download() has changed argument auto_adjust default to True
+  df = yf.download(ticker, period=f"{lookback_days}d", interval="1d", progress=False)
+ERROR:__main__:Failed to fetch data for COIN: 'tuple' object has no attribute 'lower'
+INFO:__main__:[INFO] Processing MARA
+/home/isaac_bluestein1890/trading-bot/main.py:26: FutureWarning: YF.download() has changed argument auto_adjust default to True
+  df = yf.download(ticker, period=f"{lookback_days}d", interval="1d", progress=False)
+ERROR:__main__:Failed to fetch data for MARA: 'tuple' object has no attribute 'lower'
+INFO:__main__:[INFO] Processing ROKU
+/home/isaac_bluestein1890/trading-bot/main.py:26: FutureWarning: YF.download() has changed argument auto_adjust default to True
+  df = yf.download(ticker, period=f"{lookback_days}d", interval="1d", progress=False)
+ERROR:__main__:Failed to fetch data for ROKU: 'tuple' object has no attribute 'lower'
+INFO:__main__:[INFO] Processing SPY
+/home/isaac_bluestein1890/trading-bot/main.py:26: FutureWarning: YF.download() has changed argument auto_adjust default to True
+  df = yf.download(ticker, period=f"{lookback_days}d", interval="1d", progress=False)
+ERROR:__main__:Failed to fetch data for SPY: 'tuple' object has no attribute 'lower'
+INFO:__main__:🚀 Starting trading bot
+INFO:__main__:[INFO] Processing AAPL
+/home/isaac_bluestein1890/trading-bot/main.py:26: FutureWarning: YF.download() has changed argument auto_adjust default to True
+  df = yf.download(ticker, period=f"{lookback_days}d", interval="1d", progress=False)
+ERROR:__main__:Failed to fetch data for AAPL: 'tuple' object has no attribute 'lower'
+INFO:__main__:[INFO] Processing MSFT
+/home/isaac_bluestein1890/trading-bot/main.py:26: FutureWarning: YF.download() has changed argument auto_adjust default to True
+  df = yf.download(ticker, period=f"{lookback_days}d", interval="1d", progress=False)
+ERROR:__main__:Failed to fetch data for MSFT: 'tuple' object has no attribute 'lower'
+INFO:__main__:[INFO] Processing NVDA
+/home/isaac_bluestein1890/trading-bot/main.py:26: FutureWarning: YF.download() has changed argument auto_adjust default to True
+  df = yf.download(ticker, period=f"{lookback_days}d", interval="1d", progress=False)
+ERROR:__main__:Failed to fetch data for NVDA: 'tuple' object has no attribute 'lower'
+INFO:__main__:[INFO] Processing AMD
+/home/isaac_bluestein1890/trading-bot/main.py:26: FutureWarning: YF.download() has changed argument auto_adjust default to True
+  df = yf.download(ticker, period=f"{lookback_days}d", interval="1d", progress=False)
+ERROR:__main__:Failed to fetch data for AMD: 'tuple' object has no attribute 'lower'
+INFO:__main__:[INFO] Processing TSLA
+/home/isaac_bluestein1890/trading-bot/main.py:26: FutureWarning: YF.download() has changed argument auto_adjust default to True
+  df = yf.download(ticker, period=f"{lookback_days}d", interval="1d", progress=False)
+ERROR:__main__:Failed to fetch data for TSLA: 'tuple' object has no attribute 'lower'
+INFO:__main__:[INFO] Processing AMZN
+/home/isaac_bluestein1890/trading-bot/main.py:26: FutureWarning: YF.download() has changed argument auto_adjust default to True
+  df = yf.download(ticker, period=f"{lookback_days}d", interval="1d", progress=False)
+ERROR:__main__:Failed to fetch data for AMZN: 'tuple' object has no attribute 'lower'
+INFO:__main__:[INFO] Processing META
+/home/isaac_bluestein1890/trading-bot/main.py:26: FutureWarning: YF.download() has changed argument auto_adjust default to True
+  df = yf.download(ticker, period=f"{lookback_days}d", interval="1d", progress=False)
+ERROR:__main__:Failed to fetch data for META: 'tuple' object has no attribute 'lower'
+INFO:__main__:[INFO] Processing GOOGL
+/home/isaac_bluestein1890/trading-bot/main.py:26: FutureWarning: YF.download() has changed argument auto_adjust default to True
+  df = yf.download(ticker, period=f"{lookback_days}d", interval="1d", progress=False)
+ERROR:__main__:Failed to fetch data for GOOGL: 'tuple' object has no attribute 'lower'
+INFO:__main__:[INFO] Processing NFLX
+/home/isaac_bluestein1890/trading-bot/main.py:26: FutureWarning: YF.download() has changed argument auto_adjust default to True
+  df = yf.download(ticker, period=f"{lookback_days}d", interval="1d", progress=False)
+ERROR:__main__:Failed to fetch data for NFLX: 'tuple' object has no attribute 'lower'
+INFO:__main__:[INFO] Processing BABA
+/home/isaac_bluestein1890/trading-bot/main.py:26: FutureWarning: YF.download() has changed argument auto_adjust default to True
+  df = yf.download(ticker, period=f"{lookback_days}d", interval="1d", progress=False)
+ERROR:__main__:Failed to fetch data for BABA: 'tuple' object has no attribute 'lower'
+INFO:__main__:[INFO] Processing INTC
+/home/isaac_bluestein1890/trading-bot/main.py:26: FutureWarning: YF.download() has changed argument auto_adjust default to True
+  df = yf.download(ticker, period=f"{lookback_days}d", interval="1d", progress=False)
+ERROR:__main__:Failed to fetch data for INTC: 'tuple' object has no attribute 'lower'
+INFO:__main__:[INFO] Processing CRM
+/home/isaac_bluestein1890/trading-bot/main.py:26: FutureWarning: YF.download() has changed argument auto_adjust default to True
+  df = yf.download(ticker, period=f"{lookback_days}d", interval="1d", progress=False)
+ERROR:__main__:Failed to fetch data for CRM: 'tuple' object has no attribute 'lower'
+INFO:__main__:[INFO] Processing SHOP
+/home/isaac_bluestein1890/trading-bot/main.py:26: FutureWarning: YF.download() has changed argument auto_adjust default to True
+  df = yf.download(ticker, period=f"{lookback_days}d", interval="1d", progress=False)
+ERROR:__main__:Failed to fetch data for SHOP: 'tuple' object has no attribute 'lower'
+INFO:__main__:[INFO] Processing SQ
+/home/isaac_bluestein1890/trading-bot/main.py:26: FutureWarning: YF.download() has changed argument auto_adjust default to True
+  df = yf.download(ticker, period=f"{lookback_days}d", interval="1d", progress=False)
+ERROR:yfinance:
+1 Failed download:
+ERROR:yfinance:['SQ']: YFPricesMissingError('possibly delisted; no price data found  (period=90d) (Yahoo error = "No data found, symbol may be delisted")')
+ERROR:__main__:Failed to fetch data for SQ: 'tuple' object has no attribute 'lower'
+INFO:__main__:[INFO] Processing UBER
+/home/isaac_bluestein1890/trading-bot/main.py:26: FutureWarning: YF.download() has changed argument auto_adjust default to True
+  df = yf.download(ticker, period=f"{lookback_days}d", interval="1d", progress=False)
+ERROR:__main__:Failed to fetch data for UBER: 'tuple' object has no attribute 'lower'
+INFO:__main__:[INFO] Processing PLTR
+/home/isaac_bluestein1890/trading-bot/main.py:26: FutureWarning: YF.download() has changed argument auto_adjust default to True
+  df = yf.download(ticker, period=f"{lookback_days}d", interval="1d", progress=False)
+ERROR:__main__:Failed to fetch data for PLTR: 'tuple' object has no attribute 'lower'
+INFO:__main__:[INFO] Processing COIN
+/home/isaac_bluestein1890/trading-bot/main.py:26: FutureWarning: YF.download() has changed argument auto_adjust default to True
+  df = yf.download(ticker, period=f"{lookback_days}d", interval="1d", progress=False)
+ERROR:__main__:Failed to fetch data for COIN: 'tuple' object has no attribute 'lower'
+INFO:__main__:[INFO] Processing MARA
+/home/isaac_bluestein1890/trading-bot/main.py:26: FutureWarning: YF.download() has changed argument auto_adjust default to True
+  df = yf.download(ticker, period=f"{lookback_days}d", interval="1d", progress=False)
+ERROR:__main__:Failed to fetch data for MARA: 'tuple' object has no attribute 'lower'
+INFO:__main__:[INFO] Processing ROKU
+/home/isaac_bluestein1890/trading-bot/main.py:26: FutureWarning: YF.download() has changed argument auto_adjust default to True
+  df = yf.download(ticker, period=f"{lookback_days}d", interval="1d", progress=False)
+ERROR:__main__:Failed to fetch data for ROKU: 'tuple' object has no attribute 'lower'
+INFO:__main__:[INFO] Processing SPY
+/home/isaac_bluestein1890/trading-bot/main.py:26: FutureWarning: YF.download() has changed argument auto_adjust default to True
+  df = yf.download(ticker, period=f"{lookback_days}d", interval="1d", progress=False)
+ERROR:__main__:Failed to fetch data for SPY: 'tuple' object has no attribute 'lower'
+INFO:__main__:=== LIVE OPTIONS SPREAD BOT START ===
+Email: Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 174, in <module>
+    main()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 156, in main
+    session = login()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 34, in login
+    email = input("Email: ")
+EOFError: EOF when reading a line
+INFO:__main__:=== LIVE OPTIONS SPREAD BOT START ===
+Email: Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 202, in <module>
+    main()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 152, in main
+    session = login()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 33, in login
+    email = input("Email: ")
+EOFError: EOF when reading a line
+INFO:__main__:=== LIVE OPTIONS SPREAD BOT START ===
+Email: Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 202, in <module>
+    main()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 152, in main
+    session = login()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 33, in login
+    email = input("Email: ")
+EOFError: EOF when reading a line
+INFO:__main__:=== LIVE OPTIONS SPREAD BOT START ===
+Email: Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 202, in <module>
+    main()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 152, in main
+    session = login()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 33, in login
+    email = input("Email: ")
+EOFError: EOF when reading a line

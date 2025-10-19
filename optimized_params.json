@@ -1,0 +1,1 @@
+{"AAPL": {"strategy": "ema_strategy", "sl_atr": 1.0, "tp_pct": 0.02}, "AMD": {"strategy": "ema_strategy", "sl_atr": 1.0, "tp_pct": 0.04}, "MSFT": {"strategy": "ema_strategy", "sl_atr": 1.0, "tp_pct": 0.03}}

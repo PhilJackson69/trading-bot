@@ -1,0 +1,30 @@
+
+[INFO] Processing AAPL
+[DEBUG] Fetching AAPL from 2025-04-20 to 2025-07-19 using alpaca
+[DEBUG] Columns after indicators: ['Open', 'High', 'Low', 'Close', 'Volume', 'RSI', 'ATR']
+Executing trade for AAPL...
+No trade signal.
+
+[INFO] Processing NVDA
+[DEBUG] Fetching NVDA from 2025-04-20 to 2025-07-19 using alpaca
+[DEBUG] Columns after indicators: ['Open', 'High', 'Low', 'Close', 'Volume', 'RSI', 'ATR']
+Executing trade for NVDA...
+No trade signal.
+
+[INFO] Processing TSLA
+[DEBUG] Fetching TSLA from 2025-04-20 to 2025-07-19 using alpaca
+[DEBUG] Columns after indicators: ['Open', 'High', 'Low', 'Close', 'Volume', 'RSI', 'ATR']
+Executing trade for TSLA...
+No trade signal.
+
+[INFO] Processing AMD
+[DEBUG] Fetching AMD from 2025-04-20 to 2025-07-19 using alpaca
+[DEBUG] Columns after indicators: ['Open', 'High', 'Low', 'Close', 'Volume', 'RSI', 'ATR']
+Executing trade for AMD...
+No trade signal.
+
+[INFO] Processing MSFT
+[DEBUG] Fetching MSFT from 2025-04-20 to 2025-07-19 using alpaca
+[DEBUG] Columns after indicators: ['Open', 'High', 'Low', 'Close', 'Volume', 'RSI', 'ATR']
+Executing trade for MSFT...
+No trade signal.

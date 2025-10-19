@@ -1,0 +1,801 @@
+2025-07-22 06:52:39,017 - DEBUG - AAPL expiries: ('2025-07-25', '2025-08-01', '2025-08-08', '2025-08-15', '2025-08-22', '2025-08-29', '2025-09-19', '2025-10-17', '2025-11-21', '2025-12-19', '2026-01-16', '2026-02-20', '2026-03-20', '2026-05-15', '2026-06-18', '2026-09-18', '2026-12-18', '2027-01-15', '2027-06-17', '2027-12-17')
+2025-07-22 06:52:39,120 - DEBUG - Option chain (long_call) head:
+        contractSymbol             lastTradeDate  strike  lastPrice  ...  impliedVolatility  inTheMoney  contractSize  currency
+0  AAPL250725P00110000 2025-07-15 13:30:59+00:00   110.0       0.01  ...           0.500005       False       REGULAR       USD
+1  AAPL250725P00120000 2025-07-07 14:14:02+00:00   120.0       0.01  ...           0.500005       False       REGULAR       USD
+2  AAPL250725P00125000 2025-07-15 17:14:05+00:00   125.0       0.01  ...           0.500005       False       REGULAR       USD
+3  AAPL250725P00130000 2025-07-18 13:30:15+00:00   130.0       0.01  ...           0.500005       False       REGULAR       USD
+4  AAPL250725P00135000 2025-07-14 19:47:01+00:00   135.0       0.01  ...           0.500005       False       REGULAR       USD
+
+[5 rows x 14 columns]
+
+2025-07-22 06:52:39,123 - DEBUG - [DEBUG] No valid ask price for option AAPL250725P00212500
+2025-07-22 06:52:39,243 - DEBUG - Option chain (long_call) head:
+        contractSymbol             lastTradeDate  strike  lastPrice  ...  impliedVolatility  inTheMoney  contractSize  currency
+0  AAPL250801P00110000 2025-07-18 17:15:00+00:00   110.0       0.01  ...           0.500005       False       REGULAR       USD
+1  AAPL250801P00120000 2025-07-02 15:47:21+00:00   120.0       0.03  ...           0.500005       False       REGULAR       USD
+2  AAPL250801P00125000 2025-07-21 18:18:19+00:00   125.0       0.01  ...           0.500005       False       REGULAR       USD
+3  AAPL250801P00130000 2025-07-10 19:56:54+00:00   130.0       0.02  ...           0.500005       False       REGULAR       USD
+4  AAPL250801P00135000 2025-07-21 16:15:51+00:00   135.0       0.01  ...           0.500005       False       REGULAR       USD
+
+[5 rows x 14 columns]
+
+2025-07-22 06:52:39,245 - DEBUG - [DEBUG] No valid ask price for option AAPL250801P00212500
+2025-07-22 06:52:39,343 - DEBUG - Option chain (long_call) head:
+        contractSymbol             lastTradeDate  strike  lastPrice  ...  impliedVolatility  inTheMoney  contractSize  currency
+0  AAPL250808P00110000 2025-07-14 19:27:14+00:00   110.0       0.02  ...           0.500005       False       REGULAR       USD
+1  AAPL250808P00120000 2025-07-14 16:59:50+00:00   120.0       0.02  ...           0.500005       False       REGULAR       USD
+2  AAPL250808P00125000 2025-07-11 15:13:32+00:00   125.0       0.04  ...           0.500005       False       REGULAR       USD
+3  AAPL250808P00130000 2025-07-14 13:52:21+00:00   130.0       0.04  ...           0.500005       False       REGULAR       USD
+4  AAPL250808P00135000 2025-07-18 15:26:44+00:00   135.0       0.03  ...           0.500005       False       REGULAR       USD
+
+[5 rows x 14 columns]
+
+2025-07-22 06:52:39,345 - DEBUG - [DEBUG] No valid ask price for option AAPL250808P00210000
+2025-07-22 06:52:39,346 - DEBUG - [DEBUG] No valid contracts found for AAPL in first 3 expiries (within 15% of spot).
+2025-07-22 06:52:39,350 - INFO - Trade Log | AAPL | long_call |  | Strike  | buy_to_open | Contracts: 0 | Ask:  | Cost:  | Status: fail | Notes: No option found
+2025-07-22 06:52:39,546 - DEBUG - TSLA expiries: ('2025-07-25', '2025-08-01', '2025-08-08', '2025-08-15', '2025-08-22', '2025-08-29', '2025-09-19', '2025-10-17', '2025-11-21', '2025-12-19', '2026-01-16', '2026-02-20', '2026-03-20', '2026-05-15', '2026-06-18', '2026-07-17', '2026-09-18', '2026-12-18', '2027-01-15', '2027-06-17', '2027-12-17')
+2025-07-22 06:52:39,701 - DEBUG - Option chain (long_put) head:
+        contractSymbol             lastTradeDate  strike  lastPrice  ...  impliedVolatility  inTheMoney  contractSize  currency
+0  TSLA250725P00050000 2025-07-21 15:04:16+00:00    50.0       0.01  ...           0.500005       False       REGULAR       USD
+1  TSLA250725P00060000 2025-07-15 15:33:29+00:00    60.0       0.01  ...           0.500005       False       REGULAR       USD
+2  TSLA250725P00070000 2025-07-11 19:56:48+00:00    70.0       0.01  ...           0.500005       False       REGULAR       USD
+3  TSLA250725P00080000 2025-07-16 17:18:07+00:00    80.0       0.01  ...           0.500005       False       REGULAR       USD
+4  TSLA250725P00090000 2025-07-16 19:27:00+00:00    90.0       0.01  ...           0.500005       False       REGULAR       USD
+
+[5 rows x 14 columns]
+
+2025-07-22 06:52:39,704 - DEBUG - [DEBUG] No valid ask price for option TSLA250725P00327500
+2025-07-22 06:52:39,821 - DEBUG - Option chain (long_put) head:
+        contractSymbol             lastTradeDate  strike  lastPrice  ...  impliedVolatility  inTheMoney  contractSize  currency
+0  TSLA250801P00050000 2025-07-21 19:52:44+00:00    50.0       0.01  ...           0.500005       False       REGULAR       USD
+1  TSLA250801P00060000 2025-07-21 15:04:16+00:00    60.0       0.01  ...           0.500005       False       REGULAR       USD
+2  TSLA250801P00070000 2025-07-21 18:16:03+00:00    70.0       0.01  ...           0.500005       False       REGULAR       USD
+3  TSLA250801P00080000 2025-07-09 14:06:48+00:00    80.0       0.01  ...           1.000005       False       REGULAR       USD
+4  TSLA250801P00090000 2025-07-16 15:47:57+00:00    90.0       0.03  ...           0.500005       False       REGULAR       USD
+
+[5 rows x 14 columns]
+
+2025-07-22 06:52:39,823 - DEBUG - [DEBUG] No valid ask price for option TSLA250801P00327500
+2025-07-22 06:52:39,918 - DEBUG - Option chain (long_put) head:
+        contractSymbol             lastTradeDate  strike  lastPrice  ...  impliedVolatility  inTheMoney  contractSize  currency
+0  TSLA250808P00050000 2025-07-17 15:52:34+00:00    50.0       0.01  ...           0.500005       False       REGULAR       USD
+1  TSLA250808P00060000 2025-07-15 19:43:11+00:00    60.0       0.02  ...           0.500005       False       REGULAR       USD
+2  TSLA250808P00070000 2025-07-21 15:44:10+00:00    70.0       0.01  ...           0.500005       False       REGULAR       USD
+3  TSLA250808P00080000 2025-07-16 19:56:14+00:00    80.0       0.03  ...           0.500005       False       REGULAR       USD
+4  TSLA250808P00090000 2025-07-14 15:18:41+00:00    90.0       0.03  ...           0.500005       False       REGULAR       USD
+
+[5 rows x 14 columns]
+
+2025-07-22 06:52:39,920 - DEBUG - [DEBUG] No valid ask price for option TSLA250808P00330000
+2025-07-22 06:52:39,920 - DEBUG - [DEBUG] No valid contracts found for TSLA in first 3 expiries (within 15% of spot).
+2025-07-22 06:52:39,923 - INFO - Trade Log | TSLA | long_put |  | Strike  | buy_to_open | Contracts: 0 | Ask:  | Cost:  | Status: fail | Notes: No option found
+2025-07-22 06:52:40,164 - DEBUG - NVDA expiries: ('2025-07-25', '2025-08-01', '2025-08-08', '2025-08-15', '2025-08-22', '2025-08-29', '2025-09-19', '2025-10-17', '2025-11-21', '2025-12-19', '2026-01-16', '2026-02-20', '2026-03-20', '2026-05-15', '2026-06-18', '2026-09-18', '2026-12-18', '2027-01-15', '2027-06-17', '2027-12-17')
+2025-07-22 06:52:40,275 - DEBUG - Option chain (long_call) head:
+        contractSymbol             lastTradeDate  strike  lastPrice  ...  impliedVolatility  inTheMoney  contractSize  currency
+0  NVDA250725P00025000 2025-07-16 13:38:04+00:00    25.0       0.01  ...           0.500005       False       REGULAR       USD
+1  NVDA250725P00030000 2025-06-24 14:41:51+00:00    30.0       0.01  ...           0.500005       False       REGULAR       USD
+2  NVDA250725P00040000 2025-06-25 17:36:31+00:00    40.0       0.02  ...           0.500005       False       REGULAR       USD
+3  NVDA250725P00045000 2025-06-30 14:48:47+00:00    45.0       0.01  ...           0.500005       False       REGULAR       USD
+4  NVDA250725P00055000 2025-07-03 16:25:04+00:00    55.0       0.01  ...           0.500005       False       REGULAR       USD
+
+[5 rows x 14 columns]
+
+2025-07-22 06:52:40,278 - DEBUG - [DEBUG] No valid ask price for option NVDA250725P00172500
+2025-07-22 06:52:40,375 - DEBUG - Option chain (long_call) head:
+        contractSymbol             lastTradeDate  strike  lastPrice  ...  impliedVolatility  inTheMoney  contractSize  currency
+0  NVDA250801P00010000 2025-07-15 14:37:36+00:00    10.0       0.01  ...           0.500005       False       REGULAR       USD
+1  NVDA250801P00035000 2025-07-17 19:24:57+00:00    35.0       0.01  ...           0.500005       False       REGULAR       USD
+2  NVDA250801P00045000 2025-07-01 19:54:40+00:00    45.0       0.01  ...           0.500005       False       REGULAR       USD
+3  NVDA250801P00055000 2025-07-15 14:13:10+00:00    55.0       0.04  ...           0.500005       False       REGULAR       USD
+4  NVDA250801P00060000 2025-07-16 18:57:58+00:00    60.0       0.01  ...           0.500005       False       REGULAR       USD
+
+[5 rows x 14 columns]
+
+2025-07-22 06:52:40,378 - DEBUG - [DEBUG] No valid ask price for option NVDA250801P00172500
+2025-07-22 06:52:40,467 - DEBUG - Option chain (long_call) head:
+        contractSymbol             lastTradeDate  strike  lastPrice  ...  impliedVolatility  inTheMoney  contractSize  currency
+0  NVDA250808P00045000 2025-07-01 19:50:25+00:00    45.0       0.02  ...           0.500005       False       REGULAR       USD
+1  NVDA250808P00060000 2025-07-10 18:05:49+00:00    60.0       0.01  ...           0.500005       False       REGULAR       USD
+2  NVDA250808P00065000 2025-07-08 13:40:27+00:00    65.0       0.02  ...           0.500005       False       REGULAR       USD
+3  NVDA250808P00070000 2025-07-18 17:16:04+00:00    70.0       0.01  ...           0.500005       False       REGULAR       USD
+4  NVDA250808P00075000 2025-07-11 13:47:56+00:00    75.0       0.02  ...           0.500005       False       REGULAR       USD
+
+[5 rows x 14 columns]
+
+2025-07-22 06:52:40,469 - DEBUG - [DEBUG] No valid ask price for option NVDA250808P00172500
+2025-07-22 06:52:40,469 - DEBUG - [DEBUG] No valid contracts found for NVDA in first 3 expiries (within 15% of spot).
+2025-07-22 06:52:40,471 - INFO - Trade Log | NVDA | long_call |  | Strike  | buy_to_open | Contracts: 0 | Ask:  | Cost:  | Status: fail | Notes: No option found
+2025-07-22 13:30:06,040 - DEBUG - AAPL expiries: ('2025-07-25', '2025-08-01', '2025-08-08', '2025-08-15', '2025-08-22', '2025-08-29', '2025-09-19', '2025-10-17', '2025-11-21', '2025-12-19', '2026-01-16', '2026-02-20', '2026-03-20', '2026-05-15', '2026-06-18', '2026-09-18', '2026-12-18', '2027-01-15', '2027-06-17', '2027-12-17')
+2025-07-22 13:30:06,074 - DEBUG - AAPL expiries: ('2025-07-25', '2025-08-01', '2025-08-08', '2025-08-15', '2025-08-22', '2025-08-29', '2025-09-19', '2025-10-17', '2025-11-21', '2025-12-19', '2026-01-16', '2026-02-20', '2026-03-20', '2026-05-15', '2026-06-18', '2026-09-18', '2026-12-18', '2027-01-15', '2027-06-17', '2027-12-17')
+2025-07-22 13:30:06,194 - DEBUG - Option chain (long_call) head:
+        contractSymbol             lastTradeDate  ...  contractSize  currency
+0  AAPL250725P00110000 2025-07-15 13:30:59+00:00  ...       REGULAR       USD
+1  AAPL250725P00120000 2025-07-07 14:14:02+00:00  ...       REGULAR       USD
+2  AAPL250725P00125000 2025-07-15 17:14:05+00:00  ...       REGULAR       USD
+3  AAPL250725P00130000 2025-07-18 13:30:15+00:00  ...       REGULAR       USD
+4  AAPL250725P00135000 2025-07-14 19:47:01+00:00  ...       REGULAR       USD
+
+[5 rows x 14 columns]
+
+2025-07-22 13:30:06,207 - DEBUG - [DEBUG] No valid ask price for option AAPL250725P00212500
+2025-07-22 13:30:06,236 - DEBUG - Option chain (long_call) head:
+        contractSymbol             lastTradeDate  ...  contractSize  currency
+0  AAPL250725P00110000 2025-07-15 13:30:59+00:00  ...       REGULAR       USD
+1  AAPL250725P00120000 2025-07-07 14:14:02+00:00  ...       REGULAR       USD
+2  AAPL250725P00125000 2025-07-15 17:14:05+00:00  ...       REGULAR       USD
+3  AAPL250725P00130000 2025-07-18 13:30:15+00:00  ...       REGULAR       USD
+4  AAPL250725P00135000 2025-07-14 19:47:01+00:00  ...       REGULAR       USD
+
+[5 rows x 14 columns]
+
+2025-07-22 13:30:06,240 - DEBUG - [DEBUG] No valid ask price for option AAPL250725P00212500
+2025-07-22 13:30:06,318 - DEBUG - Option chain (long_call) head:
+        contractSymbol             lastTradeDate  ...  contractSize  currency
+0  AAPL250801P00110000 2025-07-18 17:15:00+00:00  ...       REGULAR       USD
+1  AAPL250801P00120000 2025-07-02 15:47:21+00:00  ...       REGULAR       USD
+2  AAPL250801P00125000 2025-07-21 18:18:19+00:00  ...       REGULAR       USD
+3  AAPL250801P00130000 2025-07-10 19:56:54+00:00  ...       REGULAR       USD
+4  AAPL250801P00135000 2025-07-21 16:15:51+00:00  ...       REGULAR       USD
+
+[5 rows x 14 columns]
+
+2025-07-22 13:30:06,320 - DEBUG - [DEBUG] No valid ask price for option AAPL250801P00212500
+2025-07-22 13:30:06,370 - DEBUG - Option chain (long_call) head:
+        contractSymbol             lastTradeDate  ...  contractSize  currency
+0  AAPL250801P00110000 2025-07-18 17:15:00+00:00  ...       REGULAR       USD
+1  AAPL250801P00120000 2025-07-02 15:47:21+00:00  ...       REGULAR       USD
+2  AAPL250801P00125000 2025-07-21 18:18:19+00:00  ...       REGULAR       USD
+3  AAPL250801P00130000 2025-07-10 19:56:54+00:00  ...       REGULAR       USD
+4  AAPL250801P00135000 2025-07-21 16:15:51+00:00  ...       REGULAR       USD
+
+[5 rows x 14 columns]
+
+2025-07-22 13:30:06,372 - DEBUG - [DEBUG] No valid ask price for option AAPL250801P00212500
+2025-07-22 13:30:06,426 - DEBUG - Option chain (long_call) head:
+        contractSymbol             lastTradeDate  ...  contractSize  currency
+0  AAPL250808P00110000 2025-07-14 19:27:14+00:00  ...       REGULAR       USD
+1  AAPL250808P00120000 2025-07-14 16:59:50+00:00  ...       REGULAR       USD
+2  AAPL250808P00125000 2025-07-11 15:13:32+00:00  ...       REGULAR       USD
+3  AAPL250808P00130000 2025-07-14 13:52:21+00:00  ...       REGULAR       USD
+4  AAPL250808P00135000 2025-07-18 15:26:44+00:00  ...       REGULAR       USD
+
+[5 rows x 14 columns]
+
+2025-07-22 13:30:06,428 - DEBUG - [DEBUG] No valid ask price for option AAPL250808P00215000
+2025-07-22 13:30:06,428 - DEBUG - [DEBUG] No valid contracts found for AAPL in first 3 expiries (within 15% of spot).
+2025-07-22 13:30:06,433 - INFO - Trade Log | AAPL | long_call |  | Strike  | buy_to_open | Contracts: 0 | Ask:  | Cost:  | Status: fail | Notes: No option found
+2025-07-22 13:30:06,463 - DEBUG - Option chain (long_call) head:
+        contractSymbol             lastTradeDate  ...  contractSize  currency
+0  AAPL250808P00110000 2025-07-14 19:27:14+00:00  ...       REGULAR       USD
+1  AAPL250808P00120000 2025-07-14 16:59:50+00:00  ...       REGULAR       USD
+2  AAPL250808P00125000 2025-07-11 15:13:32+00:00  ...       REGULAR       USD
+3  AAPL250808P00130000 2025-07-14 13:52:21+00:00  ...       REGULAR       USD
+4  AAPL250808P00135000 2025-07-18 15:26:44+00:00  ...       REGULAR       USD
+
+[5 rows x 14 columns]
+
+2025-07-22 13:30:06,464 - DEBUG - [DEBUG] No valid ask price for option AAPL250808P00215000
+2025-07-22 13:30:06,465 - DEBUG - [DEBUG] No valid contracts found for AAPL in first 3 expiries (within 15% of spot).
+2025-07-22 13:30:06,468 - INFO - Trade Log | AAPL | long_call |  | Strike  | buy_to_open | Contracts: 0 | Ask:  | Cost:  | Status: fail | Notes: No option found
+2025-07-22 13:30:06,641 - DEBUG - TSLA expiries: ('2025-07-25', '2025-08-01', '2025-08-08', '2025-08-15', '2025-08-22', '2025-08-29', '2025-09-19', '2025-10-17', '2025-11-21', '2025-12-19', '2026-01-16', '2026-02-20', '2026-03-20', '2026-05-15', '2026-06-18', '2026-07-17', '2026-09-18', '2026-12-18', '2027-01-15', '2027-06-17', '2027-12-17')
+2025-07-22 13:30:06,687 - DEBUG - TSLA expiries: ('2025-07-25', '2025-08-01', '2025-08-08', '2025-08-15', '2025-08-22', '2025-08-29', '2025-09-19', '2025-10-17', '2025-11-21', '2025-12-19', '2026-01-16', '2026-02-20', '2026-03-20', '2026-05-15', '2026-06-18', '2026-07-17', '2026-09-18', '2026-12-18', '2027-01-15', '2027-06-17', '2027-12-17')
+2025-07-22 13:30:06,769 - DEBUG - Option chain (long_put) head:
+        contractSymbol             lastTradeDate  ...  contractSize  currency
+0  TSLA250725P00050000 2025-07-21 15:04:16+00:00  ...       REGULAR       USD
+1  TSLA250725P00060000 2025-07-15 15:33:29+00:00  ...       REGULAR       USD
+2  TSLA250725P00070000 2025-07-11 19:56:48+00:00  ...       REGULAR       USD
+3  TSLA250725P00080000 2025-07-16 17:18:07+00:00  ...       REGULAR       USD
+4  TSLA250725P00090000 2025-07-16 19:27:00+00:00  ...       REGULAR       USD
+
+[5 rows x 14 columns]
+
+2025-07-22 13:30:06,771 - DEBUG - [DEBUG] No valid ask price for option TSLA250725P00330000
+2025-07-22 13:30:06,816 - DEBUG - Option chain (long_put) head:
+        contractSymbol             lastTradeDate  ...  contractSize  currency
+0  TSLA250725P00050000 2025-07-21 15:04:16+00:00  ...       REGULAR       USD
+1  TSLA250725P00060000 2025-07-15 15:33:29+00:00  ...       REGULAR       USD
+2  TSLA250725P00070000 2025-07-11 19:56:48+00:00  ...       REGULAR       USD
+3  TSLA250725P00080000 2025-07-16 17:18:07+00:00  ...       REGULAR       USD
+4  TSLA250725P00090000 2025-07-16 19:27:00+00:00  ...       REGULAR       USD
+
+[5 rows x 14 columns]
+
+2025-07-22 13:30:06,818 - DEBUG - [DEBUG] No valid ask price for option TSLA250725P00330000
+2025-07-22 13:30:06,884 - DEBUG - Option chain (long_put) head:
+        contractSymbol             lastTradeDate  ...  contractSize  currency
+0  TSLA250801P00050000 2025-07-21 19:52:44+00:00  ...       REGULAR       USD
+1  TSLA250801P00060000 2025-07-21 15:04:16+00:00  ...       REGULAR       USD
+2  TSLA250801P00070000 2025-07-21 18:16:03+00:00  ...       REGULAR       USD
+3  TSLA250801P00080000 2025-07-09 14:06:48+00:00  ...       REGULAR       USD
+4  TSLA250801P00090000 2025-07-16 15:47:57+00:00  ...       REGULAR       USD
+
+[5 rows x 14 columns]
+
+2025-07-22 13:30:06,885 - DEBUG - [DEBUG] No valid ask price for option TSLA250801P00330000
+2025-07-22 13:30:07,009 - DEBUG - Option chain (long_put) head:
+        contractSymbol             lastTradeDate  ...  contractSize  currency
+0  TSLA250808P00050000 2025-07-17 15:52:34+00:00  ...       REGULAR       USD
+1  TSLA250808P00060000 2025-07-15 19:43:11+00:00  ...       REGULAR       USD
+2  TSLA250808P00070000 2025-07-21 15:44:10+00:00  ...       REGULAR       USD
+3  TSLA250808P00080000 2025-07-16 19:56:14+00:00  ...       REGULAR       USD
+4  TSLA250808P00090000 2025-07-14 15:18:41+00:00  ...       REGULAR       USD
+
+[5 rows x 14 columns]
+
+2025-07-22 13:30:07,012 - DEBUG - [DEBUG] No valid ask price for option TSLA250808P00330000
+2025-07-22 13:30:07,017 - DEBUG - [DEBUG] No valid contracts found for TSLA in first 3 expiries (within 15% of spot).
+2025-07-22 13:30:07,021 - DEBUG - Option chain (long_put) head:
+        contractSymbol             lastTradeDate  ...  contractSize  currency
+0  TSLA250801P00050000 2025-07-21 19:52:44+00:00  ...       REGULAR       USD
+1  TSLA250801P00060000 2025-07-21 15:04:16+00:00  ...       REGULAR       USD
+2  TSLA250801P00070000 2025-07-21 18:16:03+00:00  ...       REGULAR       USD
+3  TSLA250801P00080000 2025-07-09 14:06:48+00:00  ...       REGULAR       USD
+4  TSLA250801P00090000 2025-07-16 15:47:57+00:00  ...       REGULAR       USD
+
+[5 rows x 14 columns]
+
+2025-07-22 13:30:07,022 - INFO - Trade Log | TSLA | long_put |  | Strike  | buy_to_open | Contracts: 0 | Ask:  | Cost:  | Status: fail | Notes: No option found
+2025-07-22 13:30:07,024 - DEBUG - [DEBUG] No valid ask price for option TSLA250801P00330000
+2025-07-22 13:30:07,150 - DEBUG - Option chain (long_put) head:
+        contractSymbol             lastTradeDate  ...  contractSize  currency
+0  TSLA250808P00050000 2025-07-17 15:52:34+00:00  ...       REGULAR       USD
+1  TSLA250808P00060000 2025-07-15 19:43:11+00:00  ...       REGULAR       USD
+2  TSLA250808P00070000 2025-07-21 15:44:10+00:00  ...       REGULAR       USD
+3  TSLA250808P00080000 2025-07-16 19:56:14+00:00  ...       REGULAR       USD
+4  TSLA250808P00090000 2025-07-14 15:18:41+00:00  ...       REGULAR       USD
+
+[5 rows x 14 columns]
+
+2025-07-22 13:30:07,152 - DEBUG - [DEBUG] No valid ask price for option TSLA250808P00330000
+2025-07-22 13:30:07,152 - DEBUG - [DEBUG] No valid contracts found for TSLA in first 3 expiries (within 15% of spot).
+2025-07-22 13:30:07,155 - INFO - Trade Log | TSLA | long_put |  | Strike  | buy_to_open | Contracts: 0 | Ask:  | Cost:  | Status: fail | Notes: No option found
+2025-07-22 13:30:07,205 - DEBUG - NVDA expiries: ('2025-07-25', '2025-08-01', '2025-08-08', '2025-08-15', '2025-08-22', '2025-08-29', '2025-09-19', '2025-10-17', '2025-11-21', '2025-12-19', '2026-01-16', '2026-02-20', '2026-03-20', '2026-05-15', '2026-06-18', '2026-09-18', '2026-12-18', '2027-01-15', '2027-06-17', '2027-12-17')
+2025-07-22 13:30:07,349 - DEBUG - NVDA expiries: ('2025-07-25', '2025-08-01', '2025-08-08', '2025-08-15', '2025-08-22', '2025-08-29', '2025-09-19', '2025-10-17', '2025-11-21', '2025-12-19', '2026-01-16', '2026-02-20', '2026-03-20', '2026-05-15', '2026-06-18', '2026-09-18', '2026-12-18', '2027-01-15', '2027-06-17', '2027-12-17')
+2025-07-22 13:30:07,360 - DEBUG - Option chain (long_call) head:
+        contractSymbol             lastTradeDate  ...  contractSize  currency
+0  NVDA250725P00025000 2025-07-16 13:38:04+00:00  ...       REGULAR       USD
+1  NVDA250725P00030000 2025-06-24 14:41:51+00:00  ...       REGULAR       USD
+2  NVDA250725P00040000 2025-06-25 17:36:31+00:00  ...       REGULAR       USD
+3  NVDA250725P00045000 2025-06-30 14:48:47+00:00  ...       REGULAR       USD
+4  NVDA250725P00055000 2025-07-03 16:25:04+00:00  ...       REGULAR       USD
+
+[5 rows x 14 columns]
+
+2025-07-22 13:30:07,362 - DEBUG - [DEBUG] No valid ask price for option NVDA250725P00170000
+2025-07-22 13:30:07,486 - DEBUG - Option chain (long_call) head:
+        contractSymbol             lastTradeDate  ...  contractSize  currency
+0  NVDA250725P00025000 2025-07-16 13:38:04+00:00  ...       REGULAR       USD
+1  NVDA250725P00030000 2025-06-24 14:41:51+00:00  ...       REGULAR       USD
+2  NVDA250725P00040000 2025-06-25 17:36:31+00:00  ...       REGULAR       USD
+3  NVDA250725P00045000 2025-06-30 14:48:47+00:00  ...       REGULAR       USD
+4  NVDA250725P00055000 2025-07-03 16:25:04+00:00  ...       REGULAR       USD
+
+[5 rows x 14 columns]
+
+2025-07-22 13:30:07,488 - DEBUG - Option chain (long_call) head:
+        contractSymbol             lastTradeDate  ...  contractSize  currency
+0  NVDA250801P00010000 2025-07-15 14:37:36+00:00  ...       REGULAR       USD
+1  NVDA250801P00035000 2025-07-17 19:24:57+00:00  ...       REGULAR       USD
+2  NVDA250801P00045000 2025-07-01 19:54:40+00:00  ...       REGULAR       USD
+3  NVDA250801P00055000 2025-07-15 14:13:10+00:00  ...       REGULAR       USD
+4  NVDA250801P00060000 2025-07-16 18:57:58+00:00  ...       REGULAR       USD
+
+[5 rows x 14 columns]
+
+2025-07-22 13:30:07,489 - DEBUG - [DEBUG] No valid ask price for option NVDA250725P00170000
+2025-07-22 13:30:07,491 - DEBUG - [DEBUG] No valid ask price for option NVDA250801P00170000
+2025-07-22 13:30:07,603 - DEBUG - Option chain (long_call) head:
+        contractSymbol             lastTradeDate  ...  contractSize  currency
+0  NVDA250808P00045000 2025-07-01 19:50:25+00:00  ...       REGULAR       USD
+1  NVDA250808P00060000 2025-07-10 18:05:49+00:00  ...       REGULAR       USD
+2  NVDA250808P00065000 2025-07-08 13:40:27+00:00  ...       REGULAR       USD
+3  NVDA250808P00070000 2025-07-18 17:16:04+00:00  ...       REGULAR       USD
+4  NVDA250808P00075000 2025-07-11 13:47:56+00:00  ...       REGULAR       USD
+
+[5 rows x 14 columns]
+
+2025-07-22 13:30:07,605 - DEBUG - [DEBUG] No valid ask price for option NVDA250808P00170000
+2025-07-22 13:30:07,605 - DEBUG - [DEBUG] No valid contracts found for NVDA in first 3 expiries (within 15% of spot).
+2025-07-22 13:30:07,607 - INFO - Trade Log | NVDA | long_call |  | Strike  | buy_to_open | Contracts: 0 | Ask:  | Cost:  | Status: fail | Notes: No option found
+2025-07-22 13:30:07,648 - DEBUG - Option chain (long_call) head:
+        contractSymbol             lastTradeDate  ...  contractSize  currency
+0  NVDA250801P00010000 2025-07-15 14:37:36+00:00  ...       REGULAR       USD
+1  NVDA250801P00035000 2025-07-17 19:24:57+00:00  ...       REGULAR       USD
+2  NVDA250801P00045000 2025-07-01 19:54:40+00:00  ...       REGULAR       USD
+3  NVDA250801P00055000 2025-07-15 14:13:10+00:00  ...       REGULAR       USD
+4  NVDA250801P00060000 2025-07-16 18:57:58+00:00  ...       REGULAR       USD
+
+[5 rows x 14 columns]
+
+2025-07-22 13:30:07,651 - DEBUG - [DEBUG] No valid ask price for option NVDA250801P00170000
+2025-07-22 13:30:07,764 - DEBUG - Option chain (long_call) head:
+        contractSymbol             lastTradeDate  ...  contractSize  currency
+0  NVDA250808P00045000 2025-07-01 19:50:25+00:00  ...       REGULAR       USD
+1  NVDA250808P00060000 2025-07-10 18:05:49+00:00  ...       REGULAR       USD
+2  NVDA250808P00065000 2025-07-08 13:40:27+00:00  ...       REGULAR       USD
+3  NVDA250808P00070000 2025-07-18 17:16:04+00:00  ...       REGULAR       USD
+4  NVDA250808P00075000 2025-07-11 13:47:56+00:00  ...       REGULAR       USD
+
+[5 rows x 14 columns]
+
+2025-07-22 13:30:07,767 - DEBUG - [DEBUG] No valid ask price for option NVDA250808P00170000
+2025-07-22 13:30:07,767 - DEBUG - [DEBUG] No valid contracts found for NVDA in first 3 expiries (within 15% of spot).
+2025-07-22 13:30:07,771 - INFO - Trade Log | NVDA | long_call |  | Strike  | buy_to_open | Contracts: 0 | Ask:  | Cost:  | Status: fail | Notes: No option found
+INFO:__main__:=== LIVE OPTIONS SPREAD BOT START ===
+Email: Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 202, in <module>
+    main()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 152, in main
+    session = login()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 33, in login
+    email = input("Email: ")
+EOFError: EOF when reading a line
+INFO:__main__:=== LIVE OPTIONS SPREAD BOT START ===
+Email: Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 205, in <module>
+    main()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 148, in main
+    session = login()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 33, in login
+    email = input("Email: ")
+EOFError: EOF when reading a line
+INFO:__main__:=== LIVE OPTIONS SPREAD BOT START ===
+Email: Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 205, in <module>
+    main()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 148, in main
+    session = login()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 33, in login
+    email = input("Email: ")
+EOFError: EOF when reading a line
+INFO:__main__:=== LIVE OPTIONS SPREAD BOT START ===
+Email: Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 205, in <module>
+    main()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 148, in main
+    session = login()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 33, in login
+    email = input("Email: ")
+EOFError: EOF when reading a line
+INFO:__main__:=== LIVE OPTIONS SPREAD BOT START ===
+Email: Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 205, in <module>
+    main()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 148, in main
+    session = login()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 33, in login
+    email = input("Email: ")
+EOFError: EOF when reading a line
+INFO:__main__:=== LIVE OPTIONS SPREAD BOT START ===
+Email: Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 205, in <module>
+    main()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 148, in main
+    session = login()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 33, in login
+    email = input("Email: ")
+EOFError: EOF when reading a line
+INFO:__main__:=== LIVE OPTIONS SPREAD BOT START ===
+Email: Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 205, in <module>
+    main()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 148, in main
+    session = login()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 33, in login
+    email = input("Email: ")
+EOFError: EOF when reading a line
+INFO:__main__:=== LIVE OPTIONS SPREAD BOT START ===
+Email: Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 205, in <module>
+    main()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 148, in main
+    session = login()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 33, in login
+    email = input("Email: ")
+EOFError: EOF when reading a line
+INFO:__main__:=== LIVE OPTIONS SPREAD BOT START ===
+Email: Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 205, in <module>
+    main()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 148, in main
+    session = login()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 33, in login
+    email = input("Email: ")
+EOFError: EOF when reading a line
+INFO:__main__:=== LIVE OPTIONS SPREAD BOT START ===
+Email: Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 205, in <module>
+    main()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 148, in main
+    session = login()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 33, in login
+    email = input("Email: ")
+EOFError: EOF when reading a line
+INFO:__main__:=== LIVE OPTIONS SPREAD BOT START ===
+Email: Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 205, in <module>
+    main()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 148, in main
+    session = login()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 33, in login
+    email = input("Email: ")
+EOFError: EOF when reading a line
+INFO:__main__:=== LIVE OPTIONS SPREAD BOT START ===
+Email: Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 205, in <module>
+    main()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 148, in main
+    session = login()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 33, in login
+    email = input("Email: ")
+EOFError: EOF when reading a line
+INFO:__main__:=== LIVE OPTIONS SPREAD BOT START ===
+Email: Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 205, in <module>
+    main()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 148, in main
+    session = login()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 33, in login
+    email = input("Email: ")
+EOFError: EOF when reading a line
+INFO:__main__:=== LIVE OPTIONS SPREAD BOT START ===
+Email: Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 205, in <module>
+    main()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 148, in main
+    session = login()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 33, in login
+    email = input("Email: ")
+EOFError: EOF when reading a line
+INFO:__main__:=== LIVE OPTIONS SPREAD BOT START ===
+Email: Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 205, in <module>
+    main()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 148, in main
+    session = login()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 33, in login
+    email = input("Email: ")
+EOFError: EOF when reading a line
+INFO:__main__:=== LIVE OPTIONS SPREAD BOT START ===
+Email: Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 205, in <module>
+    main()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 148, in main
+    session = login()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 33, in login
+    email = input("Email: ")
+EOFError: EOF when reading a line
+INFO:__main__:=== LIVE OPTIONS SPREAD BOT START ===
+Email: Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 205, in <module>
+    main()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 148, in main
+    session = login()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 33, in login
+    email = input("Email: ")
+EOFError: EOF when reading a line
+INFO:__main__:=== LIVE OPTIONS SPREAD BOT START ===
+Email: Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 205, in <module>
+    main()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 148, in main
+    session = login()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 33, in login
+    email = input("Email: ")
+EOFError: EOF when reading a line
+INFO:__main__:=== LIVE OPTIONS SPREAD BOT START ===
+Email: Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 205, in <module>
+    main()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 148, in main
+    session = login()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 33, in login
+    email = input("Email: ")
+EOFError: EOF when reading a line
+INFO:__main__:=== LIVE OPTIONS SPREAD BOT START ===
+Email: Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 205, in <module>
+    main()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 148, in main
+    session = login()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 33, in login
+    email = input("Email: ")
+EOFError: EOF when reading a line
+INFO:__main__:=== LIVE OPTIONS SPREAD BOT START ===
+Email: Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 205, in <module>
+    main()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 148, in main
+    session = login()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 33, in login
+    email = input("Email: ")
+EOFError: EOF when reading a line
+INFO:__main__:=== LIVE OPTIONS SPREAD BOT START ===
+Email: Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 205, in <module>
+    main()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 148, in main
+    session = login()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 33, in login
+    email = input("Email: ")
+EOFError: EOF when reading a line
+INFO:__main__:=== LIVE OPTIONS SPREAD BOT START ===
+Email: Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 205, in <module>
+    main()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 148, in main
+    session = login()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 33, in login
+    email = input("Email: ")
+EOFError: EOF when reading a line
+INFO:__main__:=== LIVE OPTIONS SPREAD BOT START ===
+Email: Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 205, in <module>
+    main()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 148, in main
+    session = login()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 33, in login
+    email = input("Email: ")
+EOFError: EOF when reading a line
+INFO:__main__:=== LIVE OPTIONS SPREAD BOT START ===
+Email: Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 205, in <module>
+    main()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 148, in main
+    session = login()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 33, in login
+    email = input("Email: ")
+EOFError: EOF when reading a line
+INFO:__main__:=== LIVE OPTIONS SPREAD BOT START ===
+Email: Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 205, in <module>
+    main()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 148, in main
+    session = login()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 33, in login
+    email = input("Email: ")
+EOFError: EOF when reading a line
+INFO:__main__:=== LIVE OPTIONS SPREAD BOT START ===
+Email: Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 205, in <module>
+    main()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 148, in main
+    session = login()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 33, in login
+    email = input("Email: ")
+EOFError: EOF when reading a line
+INFO:__main__:=== LIVE OPTIONS SPREAD BOT START ===
+Email: Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 205, in <module>
+    main()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 148, in main
+    session = login()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 33, in login
+    email = input("Email: ")
+EOFError: EOF when reading a line
+INFO:__main__:=== LIVE OPTIONS SPREAD BOT START ===
+Email: Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 205, in <module>
+    main()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 148, in main
+    session = login()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 33, in login
+    email = input("Email: ")
+EOFError: EOF when reading a line
+INFO:__main__:=== LIVE OPTIONS SPREAD BOT START ===
+Email: Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 205, in <module>
+    main()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 148, in main
+    session = login()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 33, in login
+    email = input("Email: ")
+EOFError: EOF when reading a line
+INFO:__main__:=== LIVE OPTIONS SPREAD BOT START ===
+Email: Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 205, in <module>
+    main()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 148, in main
+    session = login()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 33, in login
+    email = input("Email: ")
+EOFError: EOF when reading a line
+INFO:__main__:=== LIVE OPTIONS SPREAD BOT START ===
+Email: Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 205, in <module>
+    main()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 148, in main
+    session = login()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 33, in login
+    email = input("Email: ")
+EOFError: EOF when reading a line
+INFO:__main__:=== LIVE OPTIONS SPREAD BOT START ===
+Email: Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 205, in <module>
+    main()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 148, in main
+    session = login()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 33, in login
+    email = input("Email: ")
+EOFError: EOF when reading a line
+INFO:__main__:=== LIVE OPTIONS SPREAD BOT START ===
+Email: Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 205, in <module>
+    main()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 148, in main
+    session = login()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 33, in login
+    email = input("Email: ")
+EOFError: EOF when reading a line
+INFO:__main__:=== LIVE OPTIONS SPREAD BOT START ===
+Email: Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 205, in <module>
+    main()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 148, in main
+    session = login()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 33, in login
+    email = input("Email: ")
+EOFError: EOF when reading a line
+INFO:__main__:=== LIVE OPTIONS SPREAD BOT START ===
+Email: Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 205, in <module>
+    main()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 148, in main
+    session = login()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 33, in login
+    email = input("Email: ")
+EOFError: EOF when reading a line
+INFO:__main__:=== LIVE OPTIONS SPREAD BOT START ===
+Email: Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 205, in <module>
+    main()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 148, in main
+    session = login()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 33, in login
+    email = input("Email: ")
+EOFError: EOF when reading a line
+INFO:__main__:=== LIVE OPTIONS SPREAD BOT START ===
+Email: Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 205, in <module>
+    main()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 148, in main
+    session = login()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 33, in login
+    email = input("Email: ")
+EOFError: EOF when reading a line
+INFO:__main__:=== LIVE OPTIONS SPREAD BOT START ===
+Email: Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 205, in <module>
+    main()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 148, in main
+    session = login()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 33, in login
+    email = input("Email: ")
+EOFError: EOF when reading a line
+INFO:__main__:=== LIVE OPTIONS SPREAD BOT START ===
+Email: Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 205, in <module>
+    main()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 148, in main
+    session = login()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 33, in login
+    email = input("Email: ")
+EOFError: EOF when reading a line
+INFO:__main__:=== LIVE OPTIONS SPREAD BOT START ===
+Email: Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 205, in <module>
+    main()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 148, in main
+    session = login()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 33, in login
+    email = input("Email: ")
+EOFError: EOF when reading a line
+INFO:__main__:=== LIVE OPTIONS SPREAD BOT START ===
+Email: Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 205, in <module>
+    main()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 148, in main
+    session = login()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 33, in login
+    email = input("Email: ")
+EOFError: EOF when reading a line
+INFO:__main__:=== LIVE OPTIONS SPREAD BOT START ===
+Email: Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 205, in <module>
+    main()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 148, in main
+    session = login()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 33, in login
+    email = input("Email: ")
+EOFError: EOF when reading a line
+INFO:__main__:=== LIVE OPTIONS SPREAD BOT START ===
+Email: Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 205, in <module>
+    main()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 148, in main
+    session = login()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 33, in login
+    email = input("Email: ")
+EOFError: EOF when reading a line
+INFO:__main__:=== LIVE OPTIONS SPREAD BOT START ===
+Email: Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 205, in <module>
+    main()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 148, in main
+    session = login()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 33, in login
+    email = input("Email: ")
+EOFError: EOF when reading a line
+INFO:__main__:=== LIVE OPTIONS SPREAD BOT START ===
+Email: Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 205, in <module>
+    main()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 148, in main
+    session = login()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 33, in login
+    email = input("Email: ")
+EOFError: EOF when reading a line
+INFO:__main__:=== LIVE OPTIONS SPREAD BOT START ===
+Email: Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 205, in <module>
+    main()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 148, in main
+    session = login()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 33, in login
+    email = input("Email: ")
+EOFError: EOF when reading a line
+INFO:__main__:=== LIVE OPTIONS SPREAD BOT START ===
+Email: Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 205, in <module>
+    main()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 148, in main
+    session = login()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 33, in login
+    email = input("Email: ")
+EOFError: EOF when reading a line
+INFO:__main__:=== LIVE OPTIONS SPREAD BOT START ===
+Email: Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 205, in <module>
+    main()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 148, in main
+    session = login()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 33, in login
+    email = input("Email: ")
+EOFError: EOF when reading a line
+INFO:__main__:=== LIVE OPTIONS SPREAD BOT START ===
+Email: Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 205, in <module>
+    main()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 148, in main
+    session = login()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 33, in login
+    email = input("Email: ")
+EOFError: EOF when reading a line
+INFO:__main__:=== LIVE OPTIONS SPREAD BOT START ===
+Email: Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 205, in <module>
+    main()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 148, in main
+    session = login()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 33, in login
+    email = input("Email: ")
+EOFError: EOF when reading a line
+INFO:__main__:=== LIVE OPTIONS SPREAD BOT START ===
+Email: Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 205, in <module>
+    main()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 148, in main
+    session = login()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 33, in login
+    email = input("Email: ")
+EOFError: EOF when reading a line
+INFO:__main__:=== LIVE OPTIONS SPREAD BOT START ===
+Email: Traceback (most recent call last):
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 205, in <module>
+    main()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 148, in main
+    session = login()
+  File "/home/isaac_bluestein1890/trading-bot/main.py", line 33, in login
+    email = input("Email: ")
+EOFError: EOF when reading a line
